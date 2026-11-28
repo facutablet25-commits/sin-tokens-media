@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T14:07:56Z",
+ "actualizado": "2026-11-28T15:50:24Z",
  "pendientes_telegram": {
   "piezas": 26,
   "lotes": 4,
@@ -140,9 +140,9 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-11-28T15:05:00Z",
+   "proxima": "2026-11-28T16:05:00Z",
    "notas": [
-    "7 posteo(s) aprobados para las próximas 24 h",
+    "6 posteo(s) aprobados para las próximas 24 h",
     "1 publicado(s) hoy"
    ]
   }
