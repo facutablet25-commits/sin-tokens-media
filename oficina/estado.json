@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T22:38:43Z",
+ "actualizado": "2026-11-28T22:39:10Z",
  "pendientes_telegram": {
   "piezas": 26,
   "lotes": 4,
@@ -95,12 +95,8 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-11-28T12:32:25Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46145059961"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-11-29T22:00:00Z",
    "notas": []
   },
@@ -138,12 +134,16 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-11-28T22:38:47Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46197580859"
+   },
    "proxima": "2026-11-28T23:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
-    "6 publicado(s) hoy"
+    "5 publicado(s) hoy"
    ]
   }
  ]
