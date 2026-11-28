@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T22:47:11Z",
+ "actualizado": "2026-11-28T23:45:43Z",
  "pendientes_telegram": {
   "piezas": 26,
   "lotes": 4,
@@ -57,9 +57,13 @@
    "nombre": "Evaluador",
    "rol": "Evalúa cada pieza antes de que te llegue y manda a rehacer lo flojo",
    "motor": "Claude",
-   "estado": "sin-datos",
-   "ultima": null,
-   "proxima": "2026-11-28T23:00:00Z",
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-11-28T23:37:28Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46202361909"
+   },
+   "proxima": "2026-11-29T23:00:00Z",
    "notas": []
   },
   {
@@ -77,17 +81,17 @@
    "notas": []
   },
   {
-   "id": "pauta",
-   "nombre": "Pauta",
-   "rol": "Propone la pauta paga dentro del tope",
-   "motor": "Claude Haiku",
+   "id": "vigia",
+   "nombre": "Vigía",
+   "rol": "Revisa cada hora que todo ande: huecos, fallas, Telegram, Gemini",
+   "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-11-22T12:37:49Z",
+    "cuando": "2026-11-28T23:45:31Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/45023194222"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46203101598"
    },
-   "proxima": "2026-11-29T12:00:00Z",
+   "proxima": "2026-11-29T00:05:00Z",
    "notas": []
   },
   {
@@ -140,10 +144,10 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-11-28T23:05:00Z",
+   "proxima": "2026-11-29T00:05:00Z",
    "notas": [
-    "2 posteo(s) aprobados para las próximas 24 h",
-    "6 publicado(s) hoy"
+    "1 posteo(s) aprobados para las próximas 24 h",
+    "7 publicado(s) hoy"
    ]
   }
  ]
