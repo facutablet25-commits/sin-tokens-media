@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-28T13:00:36Z",
+ "actualizado": "2026-11-28T13:40:55Z",
  "pendientes_telegram": {
-  "piezas": 28,
+  "piezas": 26,
   "lotes": 4,
   "productos": 0,
   "otros": 0
@@ -49,7 +49,7 @@
    },
    "proxima": "2026-12-04T03:00:00Z",
    "notas": [
-    "28 foto(s)/video(s) esperando tu OK en Telegram"
+    "26 foto(s)/video(s) esperando tu OK en Telegram"
    ]
   },
   {
@@ -140,9 +140,9 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-11-28T13:05:00Z",
+   "proxima": "2026-11-28T14:05:00Z",
    "notas": [
-    "5 posteo(s) aprobados para las próximas 24 h",
+    "7 posteo(s) aprobados para las próximas 24 h",
     "1 publicado(s) hoy"
    ]
   }
