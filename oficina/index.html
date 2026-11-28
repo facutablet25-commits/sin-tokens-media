@@ -121,21 +121,20 @@ const TAREA = {
   research:"Buscar noticias, chistes y tendencias para el lote de la semana",
   copy:"Escribir los textos de los posteos del lote",
   formatos:"Armar fotos, carruseles y videos (y rehacer los rechazados)",
-  editor:"Revisar la calidad del lote y mandártelo por Telegram",
   atencion:"Revisar pedidos de la tienda y dejar respuestas listas",
   pauta:"Proponer la pauta paga de la semana dentro del tope",
-  orquestador:"Medir la semana, actualizar aprendizajes y repartirle tareas a todo el equipo",
-  gemini:"Escribir el tuit automático de noticia o chiste",
+  gerente:"Mirar cómo salió la estrategia hoy (posteos, seguidores, ventas) y ajustarla para mañana",
+  gemini:"Buscar y tuitear chistes propios y noticias en X, sin tu OK",
   antigravity:"Programar la próxima tarea de la cola en tu PC",
   publicador:"Procesar tus OK de Telegram, publicar y avisar ventas",
   evaluador:"Evaluar cada pieza contra tu criterio antes de que te llegue, y mandar a rehacer lo flojo",
 };
-const COLOR = {research:0x4aa8ff,copy:0xff7eb6,formatos:0x9b7bff,editor:0xffc53d,atencion:0xff6b6b,
-  pauta:0xff9b45,orquestador:0x1fae66,gemini:0x6c8cff,antigravity:0x8f9bb3,publicador:0x20c5b5,
+const COLOR = {research:0x4aa8ff,copy:0xff7eb6,formatos:0x9b7bff,atencion:0xff6b6b,
+  pauta:0xff9b45,gerente:0x1fae66,gemini:0x6c8cff,antigravity:0x8f9bb3,publicador:0x20c5b5,
   evaluador:0xe85d75};
 // Escritorios: fila de atrás y fila de adelante (x, z del tablero).
 const ESCRITORIOS = {
-  research:[-9.5,-4.6], copy:[-7,-4.6], formatos:[-4.5,-4.6], editor:[-2,-4.6], gemini:[0.5,-4.6],
+  research:[-9.5,-4.6], copy:[-7,-4.6], formatos:[-4.5,-4.6], gemini:[-2,-4.6],
   atencion:[-8.3,0.6], pauta:[-5.8,0.6], antigravity:[-3.3,0.6], publicador:[-0.8,0.6], evaluador:[1.7,0.6],
 };
 // Lugares del living (x, z, rotación).
@@ -157,7 +156,7 @@ function rel(iso){
 }
 function alertas(ag){ const l = ag.notas.filter(n=>/OK/.test(n)); if(ag.estado==="fallo") l.unshift("La última corrida falló: revisala"); return l; }
 function enEscritorio(ag){ return ag.estado==="corriendo" || alertas(ag).length>0; }
-function nombre(ag){ return ag.id==="orquestador" ? "Claude, el jefe" : ag.nombre; }
+function nombre(ag){ return ag.id==="gerente" ? "Gerente de marketing (el jefe)" : ag.nombre; }
 function aviso(t){ const a = document.getElementById("aviso"); a.textContent = t; a.classList.toggle("on",!!t); }
 
 // ---------- 3D: base ----------
@@ -435,8 +434,8 @@ function poblar(){
     if(ocupado) robot(ag, x, .1, z-1.0, 0);
     etiqueta(ag ? ag.nombre : id, new THREE.Vector3(x,.35,z+.65), ocupado ? "ocupado" : "");
   }
-  if(porId.orquestador) robot(porId.orquestador, 7.6, .12, -6.6, 0, 1.2, true);
-  const libres = datos.agentes.filter(a=>a.id!=="orquestador" && !enEscritorio(a));
+  if(porId.gerente) robot(porId.gerente, 7.6, .12, -6.6, 0, 1.2, true);
+  const libres = datos.agentes.filter(a=>a.id!=="gerente" && !enEscritorio(a));
   libres.forEach((ag,i)=>{ const p = LIVING[i]; if(!p) return; const [x,z,rot] = p;
     robot(ag, x, .3, z, rot);
     const pos = rot===0 ? [x,2.55,z] : rot===Math.PI ? [x,.05,z+1.0] : [x,2.55,z];
@@ -448,7 +447,7 @@ const tip = document.getElementById("tip");
 function mostrar(ag, px, py){
   tip.replaceChildren();
   const h3 = h("h3",null,nombre(ag)); h3.append(h("span","chip "+ag.estado, ESTADO[ag.estado]||ag.estado));
-  tip.append(h3, h("div","motor", ag.id==="orquestador" ? "Orquestador · gestiona a todo el equipo" : ag.motor));
+  tip.append(h3, h("div","motor", ag.id==="gerente" ? "Gerente de marketing · define la estrategia y dirige al equipo · " + ag.motor : ag.motor));
   let tarea = TAREA[ag.id] || ag.rol;
   if(ag.id==="antigravity"){ const t = ag.notas.find(n=>/\((pendiente|en-pr|bloqueada)\)/.test(n)); tarea = t || "Sin tareas en cola"; }
   if(ag.estado==="corriendo") tip.append(h("div","k","Ahora"), h("div",null,tarea));
