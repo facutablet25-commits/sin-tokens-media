@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T11:51:54Z",
+ "actualizado": "2026-11-28T12:31:40Z",
  "pendientes_telegram": {
   "piezas": 28,
   "lotes": 4,
@@ -53,22 +53,6 @@
    ]
   },
   {
-   "id": "editor",
-   "nombre": "Editor",
-   "rol": "Filtra calidad y te pide el OK del lote",
-   "motor": "Claude",
-   "estado": "esperando-ok",
-   "ultima": {
-    "cuando": "2026-11-27T22:55:06Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46078501917"
-   },
-   "proxima": "2026-12-04T03:00:00Z",
-   "notas": [
-    "4 lote(s) esperando tu OK en Telegram"
-   ]
-  },
-  {
    "id": "evaluador",
    "nombre": "Evaluador",
    "rol": "Evalúa cada pieza antes de que te llegue y manda a rehacer lo flojo",
@@ -107,23 +91,19 @@
    "notas": []
   },
   {
-   "id": "orquestador",
-   "nombre": "Orquestador",
-   "rol": "Mide, decide y reparte tareas",
-   "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-11-22T12:38:21Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/45023194222"
-   },
-   "proxima": "2026-11-29T12:00:00Z",
+   "id": "gerente",
+   "nombre": "Gerente de marketing",
+   "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
+   "motor": "Claude Haiku (domingo: Claude)",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-11-28T22:00:00Z",
    "notas": []
   },
   {
    "id": "gemini",
    "nombre": "Gemini",
-   "rol": "Escribe el tuit diario de noticia o chiste",
+   "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
    "estado": "ok",
    "ultima": {
@@ -131,7 +111,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46002875477"
    },
-   "proxima": "2026-11-28T12:00:00Z",
+   "proxima": "2026-11-29T12:00:00Z",
    "notas": [
     "La última vez lo cubrió Claude (Gemini no estaba o falló)"
    ]
@@ -154,9 +134,13 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
-   "proxima": "2026-11-28T12:05:00Z",
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-11-28T11:52:00Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46141838338"
+   },
+   "proxima": "2026-11-28T13:05:00Z",
    "notas": [
     "1 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
