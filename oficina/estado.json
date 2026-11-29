@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29T20:53:26Z",
+ "actualizado": "2026-11-29T21:52:09Z",
  "pendientes_telegram": {
-  "piezas": 26,
+  "piezas": 25,
   "lotes": 4,
   "productos": 0,
   "otros": 0
@@ -49,7 +49,7 @@
    },
    "proxima": "2026-12-04T03:00:00Z",
    "notas": [
-    "26 foto(s)/video(s) esperando tu OK en Telegram"
+    "25 foto(s)/video(s) esperando tu OK en Telegram"
    ]
   },
   {
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-11-29T20:53:12Z",
+    "cuando": "2026-11-29T21:51:57Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46308985287"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46314478483"
    },
-   "proxima": "2026-11-29T21:05:00Z",
+   "proxima": "2026-11-29T22:05:00Z",
    "notas": []
   },
   {
@@ -144,10 +144,10 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-11-29T21:05:00Z",
+   "proxima": "2026-11-29T22:05:00Z",
    "notas": [
-    "2 posteo(s) aprobados para las próximas 24 h",
-    "4 publicado(s) hoy"
+    "3 posteo(s) aprobados para las próximas 24 h",
+    "5 publicado(s) hoy"
    ]
   }
  ]
