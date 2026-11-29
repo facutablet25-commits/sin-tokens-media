@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-11-29T22:42:57Z",
+ "actualizado": "2026-11-29T22:51:50Z",
  "pendientes_telegram": {
   "piezas": 25,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -87,9 +87,9 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-11-29T21:51:57Z",
+    "cuando": "2026-11-29T22:51:39Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46314478483"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46320043922"
    },
    "proxima": "2026-11-29T23:05:00Z",
    "notas": []
@@ -142,16 +142,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-11-29T21:52:12Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46314478483"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-11-29T23:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
-    "5 publicado(s) hoy"
+    "6 publicado(s) hoy"
    ]
   }
  ]
