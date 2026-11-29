@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:55:21Z",
+ "actualizado": "2026-11-29T19:57:57Z",
  "pendientes_telegram": {
   "piezas": 26,
   "lotes": 4,
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-11-29T18:55:06Z",
+    "cuando": "2026-11-29T19:57:42Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46297884265"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46303750589"
    },
-   "proxima": "2026-11-29T19:05:00Z",
+   "proxima": "2026-11-29T20:05:00Z",
    "notas": []
   },
   {
@@ -144,7 +144,7 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-11-29T19:05:00Z",
+   "proxima": "2026-11-29T20:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
     "4 publicado(s) hoy"
