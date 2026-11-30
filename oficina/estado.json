@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T22:01:13Z",
+ "actualizado": "2026-11-30T23:02:28Z",
  "pendientes_telegram": {
   "piezas": 24,
   "lotes": 4,
@@ -63,7 +63,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46324499416"
    },
-   "proxima": "2026-11-30T23:00:00Z",
+   "proxima": "2026-12-01T23:00:00Z",
    "notas": []
   },
   {
@@ -91,7 +91,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46522540553"
    },
-   "proxima": "2026-11-30T22:05:00Z",
+   "proxima": "2026-11-30T23:05:00Z",
    "notas": []
   },
   {
@@ -99,12 +99,8 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-11-29T22:42:42Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46319122039"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-01T22:00:00Z",
    "notas": []
   },
@@ -142,11 +138,15 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
-   "proxima": "2026-11-30T22:05:00Z",
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-11-30T22:01:19Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46522540553"
+   },
+   "proxima": "2026-11-30T23:05:00Z",
    "notas": [
-    "3 posteo(s) aprobados para las próximas 24 h",
+    "2 posteo(s) aprobados para las próximas 24 h",
     "6 publicado(s) hoy"
    ]
   }
