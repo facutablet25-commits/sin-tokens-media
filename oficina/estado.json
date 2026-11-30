@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-11-30T12:57:27Z",
+ "actualizado": "2026-11-30T12:58:54Z",
  "pendientes_telegram": {
   "piezas": 24,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -113,10 +113,16 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-11-30T12:57:31Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46423498770"
+   },
    "proxima": "2026-12-01T12:00:00Z",
-   "notas": []
+   "notas": [
+    "La última vez lo cubrió Claude (Gemini no estaba o falló)"
+   ]
   },
   {
    "id": "antigravity",
@@ -148,7 +154,7 @@
    },
    "proxima": "2026-11-30T13:05:00Z",
    "notas": [
-    "6 posteo(s) aprobados para las próximas 24 h",
+    "9 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
    ]
   }
