@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-11-30T12:58:54Z",
+ "actualizado": "2026-11-30T14:32:57Z",
  "pendientes_telegram": {
   "piezas": 24,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-11-30T12:06:25Z",
+    "cuando": "2026-11-30T14:32:41Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46415354507"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46440082038"
    },
-   "proxima": "2026-11-30T13:05:00Z",
+   "proxima": "2026-11-30T15:05:00Z",
    "notas": []
   },
   {
@@ -137,7 +137,7 @@
    },
    "proxima": null,
    "notas": [
-    "0002: lámina de captura falsa de terminal, error o diff (en-pr)",
+    "Sin tareas en cola",
     "Corre en la PC de Facu: acá se ve solo cuando abre un PR"
    ]
   },
@@ -146,13 +146,9 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-11-30T12:06:49Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46415354507"
-   },
-   "proxima": "2026-11-30T13:05:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-11-30T15:05:00Z",
    "notas": [
     "9 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
