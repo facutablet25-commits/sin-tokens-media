@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:06:44Z",
+ "actualizado": "2026-11-30T12:57:27Z",
  "pendientes_telegram": {
   "piezas": 24,
   "lotes": 4,
@@ -113,27 +113,25 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-11-29T12:49:12Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46264027946"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-01T12:00:00Z",
-   "notas": [
-    "La última vez lo cubrió Claude (Gemini no estaba o falló)"
-   ]
+   "notas": []
   },
   {
    "id": "antigravity",
    "nombre": "Antigravity",
    "rol": "Programa tareas del repo en la PC de Facu",
    "motor": "Antigravity",
-   "estado": "sin-datos",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-11-30T12:23:14Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46417953307"
+   },
    "proxima": null,
    "notas": [
-    "0002: lámina de captura falsa de terminal, error o diff (pendiente)",
+    "0002: lámina de captura falsa de terminal, error o diff (en-pr)",
     "Corre en la PC de Facu: acá se ve solo cuando abre un PR"
    ]
   },
@@ -142,8 +140,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-11-30T12:06:49Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46415354507"
+   },
    "proxima": "2026-11-30T13:05:00Z",
    "notas": [
     "6 posteo(s) aprobados para las próximas 24 h",
