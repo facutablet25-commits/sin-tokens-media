@@ -61,8 +61,23 @@ h1 i{font-style:normal;color:var(--verde)}
 .dato a{color:var(--azul);text-decoration:none}
 .notas{grid-column:1/-1;margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
 .notas li{font-size:12.5px;color:#ffd77a;background:#3a3220;border:1px solid #f5b82e44;border-radius:999px;padding:3px 10px}
+.bloque{margin-top:20px;background:var(--papel);border:1px solid var(--linea);border-radius:16px;padding:14px 18px}
+.bloque h2{margin:0 0 10px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.vps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.vps .dato b{font-size:14px}
+.act{list-style:none;margin:0;padding:0}
+.act li{display:grid;grid-template-columns:120px 1fr auto;gap:12px;padding:9px 0;border-top:1px solid var(--linea);font-size:13.5px}
+.act li:first-child{border-top:0}
+.act .q{color:var(--suave);font-size:12px}
+.act .p{color:var(--suave);font-size:12px;margin-top:2px}
+.act a{color:var(--azul);text-decoration:none;font-size:12px}
+.tag{font-family:"JetBrains Mono",monospace;font-size:10.5px;padding:1px 6px;border-radius:6px;border:1px solid var(--linea);color:var(--suave);margin-left:6px}
+.tag.vps{color:var(--verde);border-color:#3ddc8455}
 footer{margin-top:20px;color:var(--tenue);font-size:12.5px}
 @media (max-width:760px){
+  .vps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .act li{grid-template-columns:1fr auto}
+  .act li .h{grid-column:1/-1}
   .metricas{grid-template-columns:repeat(2,minmax(0,1fr))}
   .fila{grid-template-columns:1fr auto;gap:8px 12px}
   .fila .dato{grid-column:1/-1}
@@ -102,8 +117,10 @@ footer{margin-top:20px;color:var(--tenue);font-size:12.5px}
     <span class="chip fallo">Falló</span><span class="chip ok">Libre, toma mate</span>
     <span>Pasá el cursor (o tocá) un robot para ver qué hace.</span>
   </div>
+  <section class="bloque" id="b-vps"><h2>VPS · reloj de los agentes</h2><div class="vps" id="vps"></div></section>
+  <section class="bloque"><h2>Qué estuvieron haciendo · últimas corridas</h2><ul class="act" id="act"></ul></section>
   <section class="lista" id="lista"></section>
-  <footer>Datos reales de GitHub Actions y del repo. Si algo no está, se dice. Se actualiza cada hora y cuando arranca o termina un agente.</footer>
+  <footer>Datos reales de GitHub Actions, del VPS y del repo. Si algo no está, se dice. Se actualiza cada hora y cuando arranca o termina un agente.</footer>
 </main>
 <script type="module">
 import * as THREE from "three";
@@ -127,21 +144,23 @@ const TAREA = {
   gemini:"Buscar y tuitear chistes propios y noticias en X, sin tu OK",
   antigravity:"Programar la próxima tarea de la cola en tu PC",
   publicador:"Procesar tus OK de Telegram, publicar y avisar ventas",
+  redes:"Leer seguidores e interacción de IG y TikTok desde el VPS",
+  programador:"Programar la tarea de código pendiente y abrir el PR",
   evaluador:"Evaluar cada pieza contra tu criterio antes de que te llegue, y mandar a rehacer lo flojo",
 };
 const COLOR = {research:0x4aa8ff,copy:0xff7eb6,formatos:0x9b7bff,atencion:0xff6b6b,
   vigia:0xff9b45,gerente:0x1fae66,gemini:0x6c8cff,antigravity:0x8f9bb3,publicador:0x20c5b5,
-  evaluador:0xe85d75};
+  evaluador:0xe85d75,redes:0x3ddc84,programador:0xc9a2ff};
 // Escritorios: fila de atrás y fila de adelante (x, z del tablero).
 const ESCRITORIOS = {
-  research:[-9.5,-4.6], copy:[-7,-4.6], formatos:[-4.5,-4.6], gemini:[-2,-4.6],
+  research:[-9.5,-4.6], copy:[-7,-4.6], formatos:[-4.5,-4.6], gemini:[-2,-4.6], redes:[0.5,-4.6], programador:[3,-4.6],
   atencion:[-8.3,0.6], vigia:[-5.8,0.6], antigravity:[-3.3,0.6], publicador:[-0.8,0.6], evaluador:[1.7,0.6],
 };
 // Lugares del living (x, z, rotación).
 const LIVING = [
   [5.9,0.55,0],[6.9,0.55,0],[7.9,0.55,0],[8.9,0.55,0],
   [5.9,5.0,Math.PI],[6.9,5.0,Math.PI],[7.9,5.0,Math.PI],[8.9,5.0,Math.PI],
-  [4.0,2.8,Math.PI/2],[10.8,2.8,-Math.PI/2],
+  [4.0,2.8,Math.PI/2],[10.8,2.8,-Math.PI/2],[4.0,3.9,Math.PI/2],[10.8,3.9,-Math.PI/2],
 ];
 
 let datos = null, fijo = null;
@@ -540,12 +559,51 @@ function metricas(){
   aviso(viejo ? `El estado no se actualiza desde ${fecha(datos.actualizado)}. Puede que publicar.yml no esté corriendo.` : "");
 }
 
+
+// ---------- VPS y actividad ----------
+const RAW_VPS = "https://raw.githubusercontent.com/facutablet25-commits/sin-tokens-media/main/oficina/vps.json";
+let vpsDatos = null;
+function dato(t, v){ const d = h("div","dato",t); d.append(h("b",null,v)); return d; }
+function pintarVps(){
+  const c = document.getElementById("vps"); c.replaceChildren();
+  const v = [vpsDatos, datos && datos.vps].filter(Boolean).sort((a,b)=>b.actualizado.localeCompare(a.actualizado))[0];
+  if(!v){ c.append(dato("Reloj","todavía no instalado"), dato("Runner","solo se ve cuando corre algo"), dato("Qué falta","el token del reloj (te lo pedí en el hilo)")); return; }
+  const min = (Date.now()-new Date(v.actualizado))/60000;
+  const vivo = min < 45;
+  c.append(
+    dato("Reloj", vivo ? `activo · ${rel(v.actualizado)}` : `sin señal desde ${fecha(v.actualizado)}`),
+    dato("Runner", vivo ? ({trabajando:"trabajando ahora", libre:"libre, esperando trabajo", apagado:"apagado"}[v.runner]||v.runner) : "—"),
+    dato("Máquina", vivo ? `carga ${(v.carga||[])[0]??"—"} · mem ${v.memoria_pct??"—"}% · disco ${v.disco_pct??"—"}%` : "—"),
+    dato("Último disparo", (v.despachos||[])[0] ? `${v.despachos[0].workflow} · ${fecha(v.despachos[0].despachado)}` : "nada atrasado"));
+}
+function pintarActividad(){
+  const ul = document.getElementById("act"); ul.replaceChildren();
+  const lista = (datos && datos.actividad) || [];
+  if(!lista.length){ ul.append(h("li",null,"Sin datos de corridas todavía.")); return; }
+  for(const a of lista){
+    const li = h("li");
+    li.append(h("span","chip "+a.estado, a.estado==="corriendo"?"Trabajando":(a.estado==="ok"?"Terminó":"Falló")));
+    const m = h("div"); const t = h("div",null,a.nombre); t.append(h("span","tag"+(a.donde==="VPS"?" vps":""), a.donde));
+    m.append(t);
+    const det = a.ahora ? `Ahora: ${a.ahora}` : (a.pasos||[]).map(p=>(p.ok?"✓ ":"✗ ")+p.paso).join(" · ");
+    if(det) m.append(h("div","p",det));
+    m.append(h("div","q",`${fecha(a.inicio)} · lo disparó: ${a.quien}`));
+    const d = h("div","h"); if(/^https:\/\//.test(a.url||"")){ const l = h("a",null,"ver"); l.href=a.url; l.target="_blank"; l.rel="noopener"; d.append(l); }
+    li.append(m, d); ul.append(li);
+  }
+}
+async function cargarVps(){
+  for(const url of ["vps.json", RAW_VPS]){
+    try{ const r = await fetch(url+"?t="+Date.now(),{cache:"no-store"}); if(r.ok){ vpsDatos = await r.json(); break; } }catch(e){}
+  }
+  pintarVps();
+}
 async function cargar(){
   for(const url of ["estado.json", RAW]){
     try{
       const r = await fetch(url+"?t="+Date.now(),{cache:"no-store"});
       if(!r.ok) continue;
-      datos = await r.json(); if(renderer) poblar(); lista(); metricas(); return;
+      datos = await r.json(); if(renderer) poblar(); lista(); metricas(); pintarActividad(); pintarVps(); return;
     }catch(e){}
   }
   aviso("No pude leer el estado de los agentes. No muestro nada inventado: probá recargar en un rato.");
@@ -553,7 +611,8 @@ async function cargar(){
 if(renderer){ armar(); new ResizeObserver(tamano).observe(cont); tamano(); bucle(); }
 setInterval(()=>{ document.getElementById("reloj").textContent = F_HORA.format(new Date())+" ART"; if(datos) metricas(); },1000);
 setInterval(()=>{ if(!fijo) cargar(); },120000);
-document.fonts.ready.then(cargar);
+document.fonts.ready.then(()=>{ cargar(); cargarVps(); });
+setInterval(cargarVps, 120000);
 </script>
 </body>
 </html>
