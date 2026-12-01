@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T21:58:46Z",
+ "actualizado": "2026-12-01T22:09:09Z",
  "pendientes_telegram": {
   "piezas": 15,
   "lotes": 4,
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-01T21:08:27Z",
+    "cuando": "2026-12-01T22:08:45Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46745455014"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46756467674"
    },
-   "proxima": "2026-12-01T22:05:00Z",
+   "proxima": "2026-12-01T23:05:00Z",
    "notas": []
   },
   {
@@ -174,10 +174,10 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-01T22:05:00Z",
+   "proxima": "2026-12-01T23:05:00Z",
    "notas": [
-    "7 posteo(s) aprobados para las próximas 24 h",
-    "6 publicado(s) hoy"
+    "6 posteo(s) aprobados para las próximas 24 h",
+    "7 publicado(s) hoy"
    ]
   }
  ],
@@ -186,13 +186,38 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-01T21:57:52Z",
+   "inicio": "2026-12-01T22:08:04Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46754629876"
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46756467674"
   },
   {
    "nombre": "Agente diseñador (web)",
@@ -579,20 +604,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-01T21:30:01Z",
+  "actualizado": "2026-12-01T22:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 936.8,
+  "encendido_horas": 937.5,
   "carga": [
-   0.69,
-   0.42,
-   0.46
+   1.34,
+   0.75,
+   0.5
   ],
   "memoria_pct": 25,
   "disco_pct": 29,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-01T22:05:00Z",
+    "despachado": "2026-12-01T22:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "redes.yml",
     "horario": "2026-12-01T21:27:00Z",
