@@ -132,7 +132,7 @@ const TZ = "America/Argentina/Buenos_Aires";
 const F_FECHA = new Intl.DateTimeFormat("es-AR",{timeZone:TZ,weekday:"short",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
 const F_HORA = new Intl.DateTimeFormat("es-AR",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
 const ESTADO = {"corriendo":"Trabajando","esperando-ok":"Necesita tu OK","ok":"Libre","fallo":"Falló","sin-datos":"Sin corridas"};
-const RES = {success:"bien",failure:"falló",cancelled:"cancelada",timed_out:"se pasó de tiempo"};
+const RES = {success:"bien",failure:"falló",cancelled:"cancelada",timed_out:"se pasó de tiempo","sin-trabajo":"revisó, no había nada para hacer"};
 // Qué hace cada agente cuando corre (de agentes/*.md y los workflows).
 const TAREA = {
   research:"Buscar noticias, chistes y tendencias para el lote de la semana",
@@ -145,7 +145,7 @@ const TAREA = {
   antigravity:"Programar la próxima tarea de la cola en tu PC",
   publicador:"Procesar tus OK de Telegram, publicar y avisar ventas",
   redes:"Leer seguidores e interacción de IG y TikTok desde el VPS",
-  programador:"Programar la tarea de código pendiente y abrir el PR",
+  programador:"Respaldo de Antigravity: programa una tarea si lleva 24 h sin hacerse",
   evaluador:"Evaluar cada pieza contra tu criterio antes de que te llegue, y mandar a rehacer lo flojo",
 };
 const COLOR = {research:0x4aa8ff,copy:0xff7eb6,formatos:0x9b7bff,atencion:0xff6b6b,
