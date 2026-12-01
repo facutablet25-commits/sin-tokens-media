@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-01T12:17:08Z",
+ "actualizado": "2026-12-01T13:52:18Z",
  "pendientes_telegram": {
-  "piezas": 26,
+  "piezas": 25,
   "lotes": 4,
   "productos": 0,
   "otros": 0
@@ -49,7 +49,7 @@
    },
    "proxima": "2026-12-04T03:00:00Z",
    "notas": [
-    "26 foto(s)/video(s) esperando tu OK en Telegram"
+    "25 foto(s)/video(s) esperando tu OK en Telegram"
    ]
   },
   {
@@ -91,7 +91,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46644504366"
    },
-   "proxima": "2026-12-01T13:05:00Z",
+   "proxima": "2026-12-01T14:05:00Z",
    "notas": []
   },
   {
@@ -113,16 +113,10 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-11-30T12:57:31Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46423498770"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-02T12:00:00Z",
-   "notas": [
-    "La última vez lo cubrió Claude (Gemini no estaba o falló)"
-   ]
+   "notas": []
   },
   {
    "id": "antigravity",
@@ -142,9 +136,13 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
-   "proxima": "2026-12-01T13:05:00Z",
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-01T12:17:13Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46644504366"
+   },
+   "proxima": "2026-12-01T14:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
