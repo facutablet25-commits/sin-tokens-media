@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T09:44:43Z",
+ "actualizado": "2026-12-01T12:17:08Z",
  "pendientes_telegram": {
   "piezas": 26,
   "lotes": 4,
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-01T09:44:25Z",
+    "cuando": "2026-12-01T12:16:49Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46619445627"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46644504366"
    },
-   "proxima": "2026-12-01T10:05:00Z",
+   "proxima": "2026-12-01T13:05:00Z",
    "notas": []
   },
   {
@@ -119,7 +119,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46423498770"
    },
-   "proxima": "2026-12-01T12:00:00Z",
+   "proxima": "2026-12-02T12:00:00Z",
    "notas": [
     "La última vez lo cubrió Claude (Gemini no estaba o falló)"
    ]
@@ -144,7 +144,7 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-01T10:05:00Z",
+   "proxima": "2026-12-01T13:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
