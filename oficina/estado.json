@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T18:09:03Z",
+ "actualizado": "2026-12-01T19:08:54Z",
  "pendientes_telegram": {
   "piezas": 15,
   "lotes": 4,
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-01T18:08:26Z",
+    "cuando": "2026-12-01T19:08:23Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46711175815"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46722797807"
    },
-   "proxima": "2026-12-01T19:05:00Z",
+   "proxima": "2026-12-01T20:05:00Z",
    "notas": []
   },
   {
@@ -174,7 +174,7 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-01T19:05:00Z",
+   "proxima": "2026-12-01T20:05:00Z",
    "notas": [
     "5 posteo(s) aprobados para las próximas 24 h",
     "5 publicado(s) hoy"
@@ -188,7 +188,7 @@
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-01T18:08:02Z",
+   "inicio": "2026-12-01T19:08:03Z",
    "fin": null,
    "ahora": null,
    "pasos": [
@@ -217,28 +217,7 @@
      "ok": true
     }
    ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46711175815"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "corriendo",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T18:07:14Z",
-   "fin": null,
-   "ahora": "Probar ataques contra el agente",
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46711024189"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46722797807"
   },
   {
    "nombre": "Agente diseñador (web)",
@@ -246,10 +225,14 @@
    "estado": "ok",
    "quien": "a mano",
    "donde": "GitHub",
-   "inicio": "2026-12-01T18:04:33Z",
-   "fin": "2026-12-01T18:06:59Z",
+   "inicio": "2026-12-01T19:00:04Z",
+   "fin": "2026-12-01T19:00:55Z",
    "ahora": null,
    "pasos": [
+    {
+     "paso": "Secrets presentes (sin mostrar valores)",
+     "ok": true
+    },
     {
      "paso": "Preparar página",
      "ok": true
@@ -259,102 +242,27 @@
      "ok": true
     },
     {
-     "paso": "Probar ataques contra el agente",
+     "paso": "¿Hay cuenta de Cloudflare?",
      "ok": true
     },
     {
-     "paso": "¿Hay cuenta de Cloudflare?",
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
      "ok": true
     }
    ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46710503029"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T18:02:09Z",
-   "fin": "2026-12-01T18:04:16Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "Probar ataques contra el agente",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46710043214"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T17:57:05Z",
-   "fin": "2026-12-01T17:59:31Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "Probar ataques contra el agente",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46709073732"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T17:44:51Z",
-   "fin": "2026-12-01T17:46:04Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "Probar imagen con Cloudflare Workers AI",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46706737330"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46721245749"
   },
   {
    "nombre": "Fotos de la tienda (manual)",
@@ -362,8 +270,8 @@
    "estado": "ok",
    "quien": "a mano",
    "donde": "GitHub",
-   "inicio": "2026-12-01T17:43:51Z",
-   "fin": "2026-12-01T17:44:12Z",
+   "inicio": "2026-12-01T18:59:27Z",
+   "fin": "2026-12-01T18:59:53Z",
    "ahora": null,
    "pasos": [
     {
@@ -371,7 +279,7 @@
      "ok": true
     }
    ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46706542374"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46721125979"
   },
   {
    "nombre": "Agente diseñador (web)",
@@ -379,8 +287,227 @@
    "estado": "ok",
    "quien": "a mano",
    "donde": "GitHub",
-   "inicio": "2026-12-01T17:42:49Z",
-   "fin": "2026-12-01T17:43:20Z",
+   "inicio": "2026-12-01T18:58:01Z",
+   "fin": "2026-12-01T18:58:39Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Secrets presentes (sin mostrar valores)",
+     "ok": true
+    },
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46720857273"
+  },
+  {
+   "nombre": "Fotos de la tienda (manual)",
+   "workflow": "fotos-tienda.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:57:24Z",
+   "fin": "2026-12-01T18:57:45Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan.json\"",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46720742641"
+  },
+  {
+   "nombre": "Fotos de la tienda (manual)",
+   "workflow": "fotos-tienda.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:56:01Z",
+   "fin": "2026-12-01T18:56:54Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan.json\"",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46720480580"
+  },
+  {
+   "nombre": "Fotos de la tienda (manual)",
+   "workflow": "fotos-tienda.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:55:03Z",
+   "fin": "2026-12-01T18:55:25Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run python -m sintokens.compra_tienda precios",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46720291709"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:40:20Z",
+   "fin": "2026-12-01T18:41:11Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Secrets presentes (sin mostrar valores)",
+     "ok": true
+    },
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46717465018"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:29:16Z",
+   "fin": "2026-12-01T18:30:05Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Secrets presentes (sin mostrar valores)",
+     "ok": true
+    },
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46715302148"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:28:34Z",
+   "fin": "2026-12-01T18:28:58Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Secrets presentes (sin mostrar valores)",
+     "ok": true
+    },
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "Probar el agente con Gemini",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46715161277"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:17:09Z",
+   "fin": "2026-12-01T18:17:49Z",
    "ahora": null,
    "pasos": [
     {
@@ -392,120 +519,100 @@
      "ok": true
     },
     {
-     "paso": "Base nueva del termo con pico",
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    },
+    {
+     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46712923976"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T18:12:56Z",
+   "fin": "2026-12-01T18:13:39Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
      "ok": true
     },
     {
      "paso": "¿Hay cuenta de Cloudflare?",
      "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46706344513"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T17:22:21Z",
-   "fin": "2026-12-01T17:22:45Z",
-   "ahora": null,
-   "pasos": [
+    },
     {
-     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan-talles.json\"",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46702359440"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T17:21:49Z",
-   "fin": "2026-12-01T17:22:13Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan-talles.json\"",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46702253411"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T17:19:00Z",
-   "fin": "2026-12-01T17:19:27Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan-talles.json\"",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46701696036"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T17:08:03Z",
-   "fin": "2026-12-01T17:08:52Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
+     "paso": "KV del tope diario",
      "ok": true
     },
     {
-     "paso": "Run python -m sintokens.publicar",
+     "paso": "Subdominio workers.dev",
      "ok": true
     },
     {
-     "paso": "Ventas nuevas en Tiendanube",
+     "paso": "Desplegar",
      "ok": true
     },
     {
-     "paso": "Vigía (salud del sistema, sin tokens)",
+     "paso": "Clave de Gemini en el Worker",
      "ok": true
     },
     {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
      "ok": true
     }
    ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46699526392"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46712118207"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-01T18:08:01Z",
+  "actualizado": "2026-12-01T19:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 933.5,
+  "encendido_horas": 934.5,
   "carga": [
-   0.62,
-   0.58,
-   0.57
+   0.18,
+   0.48,
+   0.54
   ],
-  "memoria_pct": 24,
+  "memoria_pct": 26,
   "disco_pct": 29,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-01T19:05:00Z",
+    "despachado": "2026-12-01T19:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-01T18:05:00Z",
