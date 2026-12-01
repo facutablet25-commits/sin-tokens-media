@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T15:17:27Z",
+ "actualizado": "2026-12-01T16:40:28Z",
  "pendientes_telegram": {
   "piezas": 24,
   "lotes": 4,
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-01T15:16:51Z",
+    "cuando": "2026-12-01T16:39:40Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46677103791"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46693693394"
    },
-   "proxima": "2026-12-01T16:05:00Z",
+   "proxima": "2026-12-01T17:05:00Z",
    "notas": []
   },
   {
@@ -174,22 +174,281 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-01T16:05:00Z",
+   "proxima": "2026-12-01T17:05:00Z",
    "notas": [
-    "9 posteo(s) aprobados para las próximas 24 h",
-    "1 publicado(s) hoy"
+    "5 posteo(s) aprobados para las próximas 24 h",
+    "5 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
   {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "corriendo",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T16:40:20Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46694003655"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T16:39:26Z",
+   "fin": "2026-12-01T16:39:56Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "Probar el evaluador de fotos",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46693821940"
+  },
+  {
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T16:38:48Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46693693394"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T16:38:36Z",
+   "fin": "2026-12-01T16:39:05Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "Probar el evaluador de fotos",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46693652646"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T16:32:42Z",
+   "fin": "2026-12-01T16:33:29Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    },
+    {
+     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46692459203"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T16:26:22Z",
+   "fin": "2026-12-01T16:27:10Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    },
+    {
+     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46691161228"
+  },
+  {
+   "nombre": "Fotos de la tienda (manual)",
+   "workflow": "fotos-tienda.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T15:28:21Z",
+   "fin": "2026-12-01T15:28:44Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run python -m sintokens.fotos_tienda plan fotos/tienda/plan.json",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46679462151"
+  },
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "GitHub",
+   "inicio": "2026-12-01T15:27:21Z",
+   "fin": "2026-12-01T15:28:08Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    },
+    {
+     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46679265768"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "cron de GitHub",
    "donde": "GitHub",
    "inicio": "2026-12-01T15:16:29Z",
-   "fin": null,
+   "fin": "2026-12-01T15:17:35Z",
    "ahora": null,
    "pasos": [
     {
@@ -341,302 +600,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46673980775"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:59:19Z",
-   "fin": "2026-12-01T15:00:14Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "Probar imagen con Cloudflare Workers AI",
-     "ok": true
-    },
-    {
-     "paso": "Imágenes de prueba de Cloudflare",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46673719290"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:58:07Z",
-   "fin": "2026-12-01T14:58:57Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "Probar imagen con Cloudflare Workers AI",
-     "ok": true
-    },
-    {
-     "paso": "Imágenes de prueba de Cloudflare",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46673491599"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:57:01Z",
-   "fin": "2026-12-01T14:57:37Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "Probar imagen con Cloudflare Workers AI",
-     "ok": true
-    },
-    {
-     "paso": "Imágenes de prueba de Cloudflare",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46673283499"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:53:01Z",
-   "fin": "2026-12-01T14:53:45Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    },
-    {
-     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46672510227"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:51:43Z",
-   "fin": "2026-12-01T14:52:09Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.fotos_tienda plan fotos/tienda/plan.json",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46672261523"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:51:38Z",
-   "fin": "2026-12-01T14:52:24Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    },
-    {
-     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46672248443"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:36:06Z",
-   "fin": "2026-12-01T14:36:44Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    },
-    {
-     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46669255310"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-01T14:33:52Z",
-   "fin": "2026-12-01T14:34:32Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    },
-    {
-     "paso": "Telegram en el Worker (pedidos con archivo de impresión para Facu)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46668830546"
   }
  ],
  "vps": {
