@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T08:08:56Z",
+ "actualizado": "2026-12-02T08:28:02Z",
  "pendientes_telegram": {
   "piezas": 18,
   "lotes": 4,
@@ -186,10 +186,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-02T08:27:00Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46841370773"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-02T08:08:04Z",
-   "fin": null,
+   "fin": "2026-12-02T08:09:00Z",
    "ahora": null,
    "pasos": [
     {
@@ -552,31 +564,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46802455367"
-  },
-  {
-   "nombre": "Agente diseñador v2 (template de Vercel)",
-   "workflow": "agente-web-v2.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-02T03:23:42Z",
-   "fin": "2026-12-02T03:24:55Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "KV de los topes (el mismo de la v1)",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Claves de Gemini en el Worker",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46802241016"
   }
  ],
  "vps": {
