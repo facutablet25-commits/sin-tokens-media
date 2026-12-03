@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:09:01Z",
+ "actualizado": "2026-12-03T12:20:58Z",
  "pendientes_telegram": {
   "piezas": 19,
   "lotes": 4,
@@ -113,13 +113,9 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-02T12:20:57Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46880032205"
-   },
-   "proxima": "2026-12-03T12:17:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-04T12:17:00Z",
    "notas": []
   },
   {
@@ -166,8 +162,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-03T12:09:05Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47102620065"
+   },
    "proxima": "2026-12-03T13:05:00Z",
    "notas": [
     "5 posteo(s) aprobados para las próximas 24 h",
@@ -177,13 +177,38 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-03T12:08:04Z",
+   "inicio": "2026-12-03T12:20:04Z",
    "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes del día",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47104578482"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-03T12:08:04Z",
+   "fin": "2026-12-03T12:09:05Z",
    "ahora": null,
    "pasos": [
     {
@@ -542,40 +567,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47026184075"
-  },
-  {
-   "nombre": "Configuración (manual)",
-   "workflow": "configuracion.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-03T03:14:25Z",
-   "fin": "2026-12-03T03:14:56Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run case \"$ACCION\" in",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47026097861"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-03T12:08:02Z",
+  "actualizado": "2026-12-03T12:20:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 975.5,
+  "encendido_horas": 975.7,
   "carga": [
-   0.52,
-   0.49,
-   0.5
+   0.76,
+   0.65,
+   0.63
   ],
-  "memoria_pct": 26,
+  "memoria_pct": 27,
   "disco_pct": 29,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "diario.yml",
+    "horario": "2026-12-03T12:17:00Z",
+    "despachado": "2026-12-03T12:20:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-03T12:05:00Z",
@@ -671,13 +686,6 @@
     "workflow": "evaluar.yml",
     "horario": "2026-12-02T23:13:00Z",
     "despachado": "2026-12-02T23:16:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-02T23:05:00Z",
-    "despachado": "2026-12-02T23:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
