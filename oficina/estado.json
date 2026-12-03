@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-02T23:58:55Z",
+ "actualizado": "2026-12-03T00:04:52Z",
  "pendientes_telegram": {
   "piezas": 15,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -166,27 +166,31 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "fallo",
+   "ultima": {
+    "cuando": "2026-12-02T23:58:59Z",
+    "resultado": "cancelled",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46999263989"
+   },
    "proxima": "2026-12-03T00:05:00Z",
    "notas": [
-    "4 posteo(s) aprobados para las próximas 24 h",
+    "2 posteo(s) aprobados para las próximas 24 h",
     "12 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Gerente de marketing (diario)",
+   "workflow": "gerente.yml",
    "estado": "corriendo",
    "quien": "cron de GitHub",
    "donde": "GitHub",
-   "inicio": "2026-12-02T23:57:55Z",
+   "inicio": "2026-12-03T00:03:57Z",
    "fin": null,
    "ahora": null,
    "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46999263989"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47000119762"
   },
   {
    "nombre": "Evaluar piezas",
