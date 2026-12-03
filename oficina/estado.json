@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-03T14:15:26Z",
+ "actualizado": "2026-12-03T14:23:06Z",
  "pendientes_telegram": {
   "piezas": 19,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -120,9 +120,7 @@
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47104578482"
    },
    "proxima": "2026-12-04T12:17:00Z",
-   "notas": [
-    "La última vez lo cubrió Claude (Gemini no estaba o falló)"
-   ]
+   "notas": []
   },
   {
    "id": "antigravity",
@@ -172,8 +170,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "fallo",
+   "ultima": {
+    "cuando": "2026-12-03T14:15:31Z",
+    "resultado": "cancelled",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47124401489"
+   },
    "proxima": "2026-12-03T15:05:00Z",
    "notas": [
     "7 posteo(s) aprobados para las próximas 24 h",
@@ -183,16 +185,16 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
    "estado": "corriendo",
    "quien": "cron de GitHub",
    "donde": "GitHub",
-   "inicio": "2026-12-03T14:14:26Z",
+   "inicio": "2026-12-03T14:22:12Z",
    "fin": null,
    "ahora": null,
    "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47124401489"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47125876572"
   },
   {
    "nombre": "Publicar cola",
