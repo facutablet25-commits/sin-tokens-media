@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:56:38Z",
+ "actualizado": "2026-12-04T22:09:29Z",
  "pendientes_telegram": {
   "piezas": 15,
   "lotes": 4,
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-04T21:08:35Z",
+    "cuando": "2026-12-04T22:09:01Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47425554293"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47435263523"
    },
-   "proxima": "2026-12-04T22:05:00Z",
+   "proxima": "2026-12-04T23:05:00Z",
    "notas": []
   },
   {
@@ -168,10 +168,10 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-04T22:05:00Z",
+   "proxima": "2026-12-04T23:05:00Z",
    "notas": [
-    "7 posteo(s) aprobados para las próximas 24 h",
-    "6 publicado(s) hoy"
+    "6 posteo(s) aprobados para las próximas 24 h",
+    "8 publicado(s) hoy"
    ]
   }
  ],
@@ -180,13 +180,38 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-04T21:55:37Z",
+   "inicio": "2026-12-04T22:08:04Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47433284694"
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47435263523"
   },
   {
    "nombre": "Lectura de redes (VPS)",
@@ -557,20 +582,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-04T21:30:01Z",
+  "actualizado": "2026-12-04T22:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1008.8,
+  "encendido_horas": 1009.5,
   "carga": [
-   0.64,
-   0.55,
-   0.64
+   0.57,
+   0.7,
+   0.71
   ],
-  "memoria_pct": 24,
-  "disco_pct": 38,
+  "memoria_pct": 22,
+  "disco_pct": 39,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-04T22:05:00Z",
+    "despachado": "2026-12-04T22:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "redes.yml",
     "horario": "2026-12-04T21:27:00Z",
@@ -666,13 +698,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-04T10:05:00Z",
     "despachado": "2026-12-04T10:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-04T09:05:00Z",
-    "despachado": "2026-12-04T09:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
