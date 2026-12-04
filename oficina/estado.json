@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-04T13:09:00Z",
+ "actualizado": "2026-12-04T13:30:31Z",
  "pendientes_telegram": {
   "piezas": 16,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -154,9 +154,13 @@
    "nombre": "Programador",
    "rol": "Respaldo de Antigravity: hace una tarea de código si lleva 24 h sin hacerse",
    "motor": "Claude",
-   "estado": "sin-datos",
-   "ultima": null,
-   "proxima": "2026-12-04T13:23:00Z",
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-04T13:26:30Z",
+    "resultado": "sin-trabajo",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47343722864"
+   },
+   "proxima": "2026-12-05T13:23:00Z",
    "notas": [
     "En espera: es el respaldo de Antigravity. Toma una tarea solo si lleva 24 h sin hacerse y no es de las que hace únicamente Antigravity"
    ]
@@ -166,8 +170,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-04T13:09:04Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47340778364"
+   },
    "proxima": "2026-12-04T14:05:00Z",
    "notas": [
     "11 posteo(s) aprobados para las próximas 24 h",
@@ -177,13 +185,42 @@
  ],
  "actividad": [
   {
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
+   "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-04T13:29:27Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47344265665"
+  },
+  {
+   "nombre": "Programador (tareas de código sin la PC)",
+   "workflow": "programador.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-04T13:26:05Z",
+   "fin": "2026-12-04T13:26:30Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Próxima tarea pendiente",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47343722864"
+  },
+  {
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-04T13:08:04Z",
-   "fin": null,
+   "fin": "2026-12-04T13:09:04Z",
    "ahora": null,
    "pasos": [
     {
@@ -541,57 +578,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47264282971"
-  },
-  {
-   "nombre": "Lectura de redes (VPS)",
-   "workflow": "redes.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "VPS",
-   "inicio": "2026-12-04T04:02:08Z",
-   "fin": "2026-12-04T04:02:33Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Leer IG y TikTok",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47263528647"
-  },
-  {
-   "nombre": "Lectura de redes (VPS)",
-   "workflow": "redes.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "VPS",
-   "inicio": "2026-12-04T04:01:03Z",
-   "fin": "2026-12-04T04:01:37Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Leer IG y TikTok",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47263390730"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-04T13:08:01Z",
+  "actualizado": "2026-12-04T13:26:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1000.5,
+  "encendido_horas": 1000.8,
   "carga": [
-   0.36,
-   0.47,
-   0.52
+   0.49,
+   0.51,
+   0.51
   ],
-  "memoria_pct": 26,
+  "memoria_pct": 24,
   "disco_pct": 29,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "programador.yml",
+    "horario": "2026-12-04T13:23:00Z",
+    "despachado": "2026-12-04T13:26:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-04T13:05:00Z",
@@ -687,13 +697,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-04T01:05:00Z",
     "despachado": "2026-12-04T01:08:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-04T00:05:00Z",
-    "despachado": "2026-12-04T00:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
