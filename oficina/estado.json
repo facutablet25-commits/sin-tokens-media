@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-04T12:22:36Z",
+ "actualizado": "2026-12-04T13:09:00Z",
  "pendientes_telegram": {
   "piezas": 16,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-04T12:08:33Z",
+    "cuando": "2026-12-04T13:08:35Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47331421418"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47340778364"
    },
-   "proxima": "2026-12-04T13:05:00Z",
+   "proxima": "2026-12-04T14:05:00Z",
    "notas": []
   },
   {
@@ -166,28 +166,61 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "fallo",
-   "ultima": {
-    "cuando": "2026-12-04T12:11:01Z",
-    "resultado": "cancelled",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47331703168"
-   },
-   "proxima": "2026-12-04T13:05:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-04T14:05:00Z",
    "notas": [
-    "12 posteo(s) aprobados para las próximas 24 h",
-    "0 publicado(s) hoy"
+    "11 posteo(s) aprobados para las próximas 24 h",
+    "1 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
   {
-   "nombre": "Noticias y chistes (diario)",
-   "workflow": "diario.yml",
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-04T12:20:04Z",
+   "inicio": "2026-12-04T13:08:04Z",
    "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47340778364"
+  },
+  {
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-04T12:20:04Z",
+   "fin": "2026-12-04T12:22:40Z",
    "ahora": null,
    "pasos": [
     {
@@ -542,40 +575,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47263390730"
-  },
-  {
-   "nombre": "Configuración (manual)",
-   "workflow": "configuracion.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-04T03:43:39Z",
-   "fin": "2026-12-04T03:44:10Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run case \"$ACCION\" in",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47261320086"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-04T12:20:02Z",
+  "actualizado": "2026-12-04T13:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 999.7,
+  "encendido_horas": 1000.5,
   "carga": [
-   0.45,
-   0.66,
-   0.6
+   0.36,
+   0.47,
+   0.52
   ],
-  "memoria_pct": 23,
+  "memoria_pct": 26,
   "disco_pct": 29,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-04T13:05:00Z",
+    "despachado": "2026-12-04T13:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "diario.yml",
     "horario": "2026-12-04T12:17:00Z",
@@ -671,13 +694,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-04T00:05:00Z",
     "despachado": "2026-12-04T00:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "evaluar.yml",
-    "horario": "2026-12-03T23:13:00Z",
-    "despachado": "2026-12-03T23:16:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
