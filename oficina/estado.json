@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T04:09:05Z",
+ "actualizado": "2026-12-04T04:20:47Z",
  "pendientes_telegram": {
   "piezas": 18,
   "lotes": 4,
@@ -177,13 +177,37 @@
  ],
  "actividad": [
   {
+   "nombre": "Contenido semanal",
+   "workflow": "contenido.yml",
+   "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-04T04:20:24Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47265835973"
+  },
+  {
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-04T04:19:44Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47265750300"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-04T04:08:04Z",
-   "fin": null,
+   "fin": "2026-12-04T04:09:10Z",
    "ahora": null,
    "pasos": [
     {
@@ -445,88 +469,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47240726850"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-04T00:08:05Z",
-   "fin": "2026-12-04T00:10:06Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47233619810"
-  },
-  {
-   "nombre": "Evaluar piezas",
-   "workflow": "evaluar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-03T23:16:05Z",
-   "fin": "2026-12-03T23:25:15Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
-     "ok": true
-    },
-    {
-     "paso": "Huecos en la cola",
-     "ok": true
-    },
-    {
-     "paso": "Piezas a evaluar",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador",
-     "ok": true
-    },
-    {
-     "paso": "Para rehacer (1)",
-     "ok": true
-    },
-    {
-     "paso": "Rehacer (1)",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador (2)",
-     "ok": true
-    },
-    {
-     "paso": "Para rehacer (2)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47225713732"
   }
  ],
  "vps": {
