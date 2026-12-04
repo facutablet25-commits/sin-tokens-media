@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T20:56:46Z",
+ "actualizado": "2026-12-04T21:09:04Z",
  "pendientes_telegram": {
   "piezas": 15,
   "lotes": 4,
@@ -87,11 +87,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-04T20:08:35Z",
+    "cuando": "2026-12-04T21:08:35Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47415444397"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47425554293"
    },
-   "proxima": "2026-12-04T21:05:00Z",
+   "proxima": "2026-12-04T22:05:00Z",
    "notas": []
   },
   {
@@ -168,10 +168,10 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-04T21:05:00Z",
+   "proxima": "2026-12-04T22:05:00Z",
    "notas": [
-    "7 posteo(s) aprobados para las próximas 24 h",
-    "5 publicado(s) hoy"
+    "6 posteo(s) aprobados para las próximas 24 h",
+    "6 publicado(s) hoy"
    ]
   }
  ],
@@ -180,13 +180,38 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-04T20:55:33Z",
+   "inicio": "2026-12-04T21:08:03Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47423486272"
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47425554293"
   },
   {
    "nombre": "Publicar cola",
@@ -573,20 +598,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-04T20:40:01Z",
+  "actualizado": "2026-12-04T21:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1008.0,
+  "encendido_horas": 1008.5,
   "carga": [
-   1.04,
-   0.91,
-   0.74
+   0.59,
+   0.79,
+   0.81
   ],
   "memoria_pct": 25,
   "disco_pct": 38,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-04T21:05:00Z",
+    "despachado": "2026-12-04T21:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-04T20:05:00Z",
@@ -682,13 +714,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-04T08:05:00Z",
     "despachado": "2026-12-04T08:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-04T07:05:00Z",
-    "despachado": "2026-12-04T07:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
