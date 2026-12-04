@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T20:09:00Z",
+ "actualizado": "2026-12-04T20:56:46Z",
  "pendientes_telegram": {
   "piezas": 15,
   "lotes": 4,
@@ -180,10 +180,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-04T20:55:33Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47423486272"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-04T20:08:04Z",
-   "fin": null,
+   "fin": "2026-12-04T20:09:04Z",
    "ahora": null,
    "pasos": [
     {
@@ -558,57 +570,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47331421418"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-04T11:08:03Z",
-   "fin": "2026-12-04T11:09:12Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47322389861"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-04T20:08:02Z",
+  "actualizado": "2026-12-04T20:40:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1007.5,
+  "encendido_horas": 1008.0,
   "carga": [
-   0.24,
-   0.49,
-   0.62
+   1.04,
+   0.91,
+   0.74
   ],
-  "memoria_pct": 23,
+  "memoria_pct": 25,
   "disco_pct": 38,
   "runner": "libre",
   "despachos": [
