@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T12:10:56Z",
+ "actualizado": "2026-12-04T12:20:59Z",
  "pendientes_telegram": {
   "piezas": 16,
   "lotes": 4,
@@ -113,13 +113,9 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-03T12:21:05Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47104578482"
-   },
-   "proxima": "2026-12-04T12:17:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-05T12:17:00Z",
    "notas": []
   },
   {
@@ -166,8 +162,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "fallo",
+   "ultima": {
+    "cuando": "2026-12-04T12:11:01Z",
+    "resultado": "cancelled",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47331703168"
+   },
    "proxima": "2026-12-04T13:05:00Z",
    "notas": [
     "7 posteo(s) aprobados para las próximas 24 h",
@@ -177,16 +177,29 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-04T12:09:56Z",
+   "inicio": "2026-12-04T12:20:04Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47331703168"
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes del día",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47333266471"
   },
   {
    "nombre": "Publicar cola",
@@ -537,20 +550,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-04T12:08:02Z",
+  "actualizado": "2026-12-04T12:20:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 999.5,
+  "encendido_horas": 999.7,
   "carga": [
-   0.59,
-   0.61,
-   0.46
+   0.45,
+   0.66,
+   0.6
   ],
-  "memoria_pct": 25,
+  "memoria_pct": 23,
   "disco_pct": 29,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "diario.yml",
+    "horario": "2026-12-04T12:17:00Z",
+    "despachado": "2026-12-04T12:20:02Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-04T12:05:00Z",
@@ -646,13 +666,6 @@
     "workflow": "evaluar.yml",
     "horario": "2026-12-03T23:13:00Z",
     "despachado": "2026-12-03T23:16:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-03T23:05:00Z",
-    "despachado": "2026-12-03T23:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
