@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T12:09:02Z",
+ "actualizado": "2026-12-04T12:10:56Z",
  "pendientes_telegram": {
   "piezas": 16,
   "lotes": 4,
@@ -180,10 +180,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-04T12:09:56Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47331703168"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-04T12:08:04Z",
-   "fin": null,
+   "fin": "2026-12-04T12:09:06Z",
    "ahora": null,
    "pasos": [
     {
@@ -522,23 +534,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47261320086"
-  },
-  {
-   "nombre": "Configuración (manual)",
-   "workflow": "configuracion.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-04T03:31:41Z",
-   "fin": "2026-12-04T03:32:14Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run case \"$ACCION\" in",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47259857132"
   }
  ],
  "vps": {
