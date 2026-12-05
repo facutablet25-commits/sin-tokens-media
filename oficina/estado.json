@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-05T12:21:05Z",
+ "actualizado": "2026-12-05T12:22:01Z",
  "pendientes_telegram": {
   "piezas": 9,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -113,8 +113,12 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-05T12:21:35Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47519079573"
+   },
    "proxima": "2026-12-06T12:17:00Z",
    "notas": []
   },
@@ -170,7 +174,7 @@
    },
    "proxima": "2026-12-05T13:05:00Z",
    "notas": [
-    "3 posteo(s) aprobados para las próximas 24 h",
+    "7 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
    ]
   }
@@ -196,6 +200,14 @@
     },
     {
      "paso": "Fuentes del día",
+     "ok": true
+    },
+    {
+     "paso": "Noticias (Gemini)",
+     "ok": true
+    },
+    {
+     "paso": "Validar el tuit automático",
      "ok": true
     }
    ],
