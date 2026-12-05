@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T08:09:01Z",
+ "actualizado": "2026-12-05T08:56:38Z",
  "pendientes_telegram": {
   "piezas": 9,
   "lotes": 4,
@@ -180,10 +180,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-05T08:55:29Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47501553678"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-05T08:08:03Z",
-   "fin": null,
+   "fin": "2026-12-05T08:09:05Z",
    "ahora": null,
    "pasos": [
     {
@@ -590,35 +602,18 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47444197039"
-  },
-  {
-   "nombre": "Configuración (manual)",
-   "workflow": "configuracion.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-04T22:38:32Z",
-   "fin": "2026-12-04T22:39:04Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.telegram diagnostico",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47439957584"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-05T08:08:01Z",
+  "actualizado": "2026-12-05T08:38:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1019.5,
+  "encendido_horas": 1020.0,
   "carga": [
-   0.22,
-   0.19,
-   0.22
+   1.28,
+   1.18,
+   0.63
   ],
   "memoria_pct": 24,
   "disco_pct": 40,
