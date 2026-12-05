@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-05T22:18:50Z",
+ "actualizado": "2026-12-05T22:50:18Z",
  "pendientes_telegram": {
   "piezas": 8,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -166,12 +166,8 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-05T22:10:21Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47575127953"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-05T23:05:00Z",
    "notas": [
     "5 posteo(s) aprobados para las próximas 24 h",
@@ -181,13 +177,25 @@
  ],
  "actividad": [
   {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-05T22:49:18Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47579012483"
+  },
+  {
    "nombre": "Gerente de marketing (diario)",
    "workflow": "gerente.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-05T22:16:04Z",
-   "fin": null,
+   "fin": "2026-12-05T22:18:56Z",
    "ahora": null,
    "pasos": [
     {
@@ -558,37 +566,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47528782446"
-  },
-  {
-   "nombre": "Programador (tareas de código sin la PC)",
-   "workflow": "programador.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-05T13:26:04Z",
-   "fin": "2026-12-05T13:26:40Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Próxima tarea pendiente",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47524985625"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-05T22:16:01Z",
+  "actualizado": "2026-12-05T22:46:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1033.6,
+  "encendido_horas": 1034.1,
   "carga": [
-   0.07,
-   0.24,
-   0.27
+   0.16,
+   0.2,
+   0.24
   ],
-  "memoria_pct": 22,
+  "memoria_pct": 23,
   "disco_pct": 41,
   "runner": "libre",
   "despachos": [
