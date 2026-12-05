@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:09:07Z",
+ "actualizado": "2026-12-05T15:51:01Z",
  "pendientes_telegram": {
   "piezas": 9,
   "lotes": 4,
@@ -180,10 +180,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-05T15:49:52Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47538452046"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-05T15:08:06Z",
-   "fin": null,
+   "fin": "2026-12-05T15:09:12Z",
    "ahora": null,
    "pasos": [
     {
@@ -558,55 +570,18 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47487334088"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-05T05:08:03Z",
-   "fin": "2026-12-05T05:09:20Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47482237038"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-05T15:08:02Z",
+  "actualizado": "2026-12-05T15:40:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1026.5,
+  "encendido_horas": 1027.0,
   "carga": [
-   0.59,
-   0.42,
-   0.38
+   0.22,
+   0.26,
+   0.24
   ],
   "memoria_pct": 22,
   "disco_pct": 40,
