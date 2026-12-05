@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-05T13:05:24Z",
+ "actualizado": "2026-12-05T13:13:54Z",
  "pendientes_telegram": {
   "piezas": 9,
   "lotes": 4,
   "productos": 0,
   "otros": 0
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -166,8 +166,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "fallo",
+   "ultima": {
+    "cuando": "2026-12-05T13:05:29Z",
+    "resultado": "cancelled",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47522977381"
+   },
    "proxima": "2026-12-05T14:05:00Z",
    "notas": [
     "6 posteo(s) aprobados para las próximas 24 h",
@@ -177,16 +181,16 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
    "estado": "corriendo",
    "quien": "cron de GitHub",
    "donde": "GitHub",
-   "inicio": "2026-12-05T13:04:12Z",
+   "inicio": "2026-12-05T13:12:51Z",
    "fin": null,
    "ahora": null,
    "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47522977381"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47523776951"
   },
   {
    "nombre": "Noticias y chistes (diario)",
