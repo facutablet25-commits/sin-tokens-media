@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T22:09:25Z",
+ "actualizado": "2026-12-06T22:17:16Z",
  "pendientes_telegram": {
   "piezas": 10,
   "lotes": 4,
@@ -109,13 +109,9 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-05T22:18:28Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47575899402"
-   },
-   "proxima": "2026-12-06T22:13:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-07T22:13:00Z",
    "notas": []
   },
   {
@@ -176,8 +172,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-06T22:09:30Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47708183775"
+   },
    "proxima": "2026-12-06T23:05:00Z",
    "notas": [
     "3 posteo(s) aprobados para las próximas 24 h",
@@ -187,13 +187,38 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Gerente de marketing (diario)",
+   "workflow": "gerente.yml",
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-06T22:08:04Z",
+   "inicio": "2026-12-06T22:16:05Z",
    "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Métricas de X de los últimos 2 días",
+     "ok": true
+    },
+    {
+     "paso": "Tuits contra la mediana propia",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47709033922"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-06T22:08:04Z",
+   "fin": "2026-12-06T22:09:30Z",
    "ahora": null,
    "pasos": [
     {
@@ -632,56 +657,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47656680383"
-  },
-  {
-   "nombre": "Calendario web (despliegue)",
-   "workflow": "calendario-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-06T13:35:01Z",
-   "fin": "2026-12-06T13:35:35Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run npm ci --no-audit --no-fund",
-     "ok": true
-    },
-    {
-     "paso": "Run npm test",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Token del repo en el Worker",
-     "ok": true
-    },
-    {
-     "paso": "Probar en vivo (sin clave tiene que pedir clave)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47655821745"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-06T22:08:02Z",
+  "actualizado": "2026-12-06T22:16:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1057.5,
+  "encendido_horas": 1057.6,
   "carga": [
-   0.27,
-   0.39,
-   0.44
+   0.44,
+   0.38,
+   0.41
   ],
-  "memoria_pct": 21,
+  "memoria_pct": 22,
   "disco_pct": 41,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "gerente.yml",
+    "horario": "2026-12-06T22:13:00Z",
+    "despachado": "2026-12-06T22:16:02Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-06T22:05:00Z",
@@ -777,13 +776,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-06T12:05:00Z",
     "despachado": "2026-12-06T12:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-06T11:05:00Z",
-    "despachado": "2026-12-06T11:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
