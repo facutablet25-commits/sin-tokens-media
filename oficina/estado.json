@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:00:43Z",
+ "actualizado": "2026-12-06T13:08:23Z",
  "pendientes_telegram": {
   "piezas": 11,
   "lotes": 4,
@@ -91,7 +91,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47647539827"
    },
-   "proxima": "2026-12-06T13:05:00Z",
+   "proxima": "2026-12-06T14:05:00Z",
    "notas": []
   },
   {
@@ -120,9 +120,7 @@
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47648658465"
    },
    "proxima": "2026-12-07T12:17:00Z",
-   "notas": [
-    "La última vez lo cubrió Claude (Gemini no estaba o falló)"
-   ]
+   "notas": []
   },
   {
    "id": "antigravity",
@@ -170,37 +168,37 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-06T13:05:00Z",
+   "proxima": "2026-12-06T14:05:00Z",
    "notas": [
-    "6 posteo(s) aprobados para las próximas 24 h",
+    "5 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
   {
-   "nombre": "Ciclo semanal del Gerente de marketing",
-   "workflow": "semanal.yml",
-   "estado": "corriendo",
-   "quien": "cron de GitHub",
-   "donde": "GitHub",
-   "inicio": "2026-12-06T13:00:27Z",
-   "fin": null,
-   "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47652424847"
-  },
-  {
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "a mano",
    "donde": "GitHub",
-   "inicio": "2026-12-06T12:59:39Z",
+   "inicio": "2026-12-06T13:08:04Z",
    "fin": null,
    "ahora": null,
    "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47652340466"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47653173605"
+  },
+  {
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
+   "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-06T13:07:27Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47653115354"
   },
   {
    "nombre": "Noticias y chistes (diario)",
