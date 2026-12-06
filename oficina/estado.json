@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T19:08:59Z",
+ "actualizado": "2026-12-06T19:58:10Z",
  "pendientes_telegram": {
   "piezas": 10,
   "lotes": 4,
@@ -39,7 +39,7 @@
   {
    "id": "formatos",
    "nombre": "Formatos",
-   "rol": "Arma fotos, carruseles y videos",
+   "rol": "Arma fotos, carruseles e historias",
    "motor": "Claude",
    "estado": "esperando-ok",
    "ultima": {
@@ -51,6 +51,16 @@
    "notas": [
     "10 foto(s)/video(s) esperando tu OK en Telegram"
    ]
+  },
+  {
+   "id": "video",
+   "nombre": "Video",
+   "rol": "Arma los Reels y TikTok con el molde de ritmo",
+   "motor": "Claude Fable",
+   "estado": "sin-datos",
+   "ultima": null,
+   "proxima": "2026-12-11T03:07:00Z",
+   "notas": []
   },
   {
    "id": "evaluador",
@@ -180,10 +190,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-06T19:57:21Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47694573765"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-06T19:08:04Z",
-   "fin": null,
+   "fin": "2026-12-06T19:09:04Z",
    "ahora": null,
    "pasos": [
     {
@@ -598,61 +620,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47648658465"
-  },
-  {
-   "nombre": "Ciclo semanal del Gerente de marketing",
-   "workflow": "semanal.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-06T12:14:03Z",
-   "fin": "2026-12-06T12:15:53Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Procesar aprobaciones pendientes",
-     "ok": true
-    },
-    {
-     "paso": "Renovar token de Meta (vence a los 60 días)",
-     "ok": true
-    },
-    {
-     "paso": "Métricas de X (seguidores y posteos)",
-     "ok": true
-    },
-    {
-     "paso": "Coincidencia Evaluador vs Facu (reportes/coincidencia.md)",
-     "ok": true
-    },
-    {
-     "paso": "Meta de seguidores (ritmo contra 100 por red)",
-     "ok": true
-    },
-    {
-     "paso": "Atención",
-     "ok": true
-    },
-    {
-     "paso": "Gerente (semanal)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47648091177"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-06T19:08:02Z",
+  "actualizado": "2026-12-06T19:40:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1054.5,
+  "encendido_horas": 1055.0,
   "carga": [
-   0.18,
-   0.29,
-   0.3
+   0.04,
+   0.22,
+   0.25
   ],
-  "memoria_pct": 20,
+  "memoria_pct": 22,
   "disco_pct": 40,
   "runner": "libre",
   "despachos": [
