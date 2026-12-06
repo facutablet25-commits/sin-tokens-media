@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T12:08:58Z",
+ "actualizado": "2026-12-06T12:20:53Z",
  "pendientes_telegram": {
   "piezas": 11,
   "lotes": 4,
@@ -73,11 +73,11 @@
    "motor": "Claude Haiku",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-11-29T12:53:29Z",
+    "cuando": "2026-12-06T12:15:02Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/46264519857"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47648091177"
    },
-   "proxima": "2026-12-06T12:11:00Z",
+   "proxima": "2026-12-13T12:11:00Z",
    "notas": []
   },
   {
@@ -113,13 +113,9 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-05T12:21:35Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47519079573"
-   },
-   "proxima": "2026-12-06T12:17:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-07T12:17:00Z",
    "notas": []
   },
   {
@@ -166,8 +162,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-06T12:09:04Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47647539827"
+   },
    "proxima": "2026-12-06T13:05:00Z",
    "notas": [
     "3 posteo(s) aprobados para las próximas 24 h",
@@ -177,13 +177,79 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-06T12:08:03Z",
+   "inicio": "2026-12-06T12:20:05Z",
    "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes del día",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47648658465"
+  },
+  {
+   "nombre": "Ciclo semanal del Gerente de marketing",
+   "workflow": "semanal.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-06T12:14:03Z",
+   "fin": "2026-12-06T12:15:53Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Procesar aprobaciones pendientes",
+     "ok": true
+    },
+    {
+     "paso": "Renovar token de Meta (vence a los 60 días)",
+     "ok": true
+    },
+    {
+     "paso": "Métricas de X (seguidores y posteos)",
+     "ok": true
+    },
+    {
+     "paso": "Coincidencia Evaluador vs Facu (reportes/coincidencia.md)",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    },
+    {
+     "paso": "Atención",
+     "ok": true
+    },
+    {
+     "paso": "Gerente (semanal)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47648091177"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-06T12:08:03Z",
+   "fin": "2026-12-06T12:09:04Z",
    "ahora": null,
    "pasos": [
     {
@@ -585,105 +651,37 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47601684701"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-06T02:08:04Z",
-   "fin": "2026-12-06T02:09:19Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47596622998"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-06T01:08:04Z",
-   "fin": "2026-12-06T01:09:27Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47591473139"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-06T12:08:01Z",
+  "actualizado": "2026-12-06T12:20:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1047.5,
+  "encendido_horas": 1047.7,
   "carga": [
-   0.02,
-   0.17,
-   0.22
+   0.24,
+   0.29,
+   0.27
   ],
-  "memoria_pct": 24,
+  "memoria_pct": 23,
   "disco_pct": 30,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "diario.yml",
+    "horario": "2026-12-06T12:17:00Z",
+    "despachado": "2026-12-06T12:20:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
+   {
+    "workflow": "semanal.yml",
+    "horario": "2026-12-06T12:11:00Z",
+    "despachado": "2026-12-06T12:14:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-06T12:05:00Z",
@@ -772,20 +770,6 @@
     "workflow": "evaluar.yml",
     "horario": "2026-12-05T23:13:00Z",
     "despachado": "2026-12-05T23:16:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-05T23:05:00Z",
-    "despachado": "2026-12-05T23:08:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "gerente.yml",
-    "horario": "2026-12-05T22:13:00Z",
-    "despachado": "2026-12-05T22:16:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
