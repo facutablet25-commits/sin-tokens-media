@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T08:08:53Z",
+ "actualizado": "2026-12-06T08:56:15Z",
  "pendientes_telegram": {
   "piezas": 13,
   "lotes": 4,
@@ -180,10 +180,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-06T08:55:18Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47630361101"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-06T08:08:02Z",
-   "fin": null,
+   "fin": "2026-12-06T08:08:59Z",
    "ahora": null,
    "pasos": [
     {
@@ -590,65 +602,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47586113918"
-  },
-  {
-   "nombre": "Evaluar piezas",
-   "workflow": "evaluar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-05T23:16:05Z",
-   "fin": "2026-12-05T23:31:24Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
-     "ok": true
-    },
-    {
-     "paso": "Huecos en la cola",
-     "ok": true
-    },
-    {
-     "paso": "Piezas a evaluar",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador",
-     "ok": true
-    },
-    {
-     "paso": "Para rehacer (1)",
-     "ok": true
-    },
-    {
-     "paso": "Rehacer (1)",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador (2)",
-     "ok": true
-    },
-    {
-     "paso": "Para rehacer (2)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47581487535"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-06T08:08:01Z",
+  "actualizado": "2026-12-06T08:38:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1043.5,
+  "encendido_horas": 1044.0,
   "carga": [
-   0.47,
-   0.42,
-   0.38
+   1.01,
+   0.51,
+   0.4
   ],
-  "memoria_pct": 23,
+  "memoria_pct": 24,
   "disco_pct": 30,
   "runner": "libre",
   "despachos": [
