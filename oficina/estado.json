@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T01:09:01Z",
+ "actualizado": "2026-12-07T01:16:25Z",
  "pendientes_telegram": {
   "piezas": 12,
   "lotes": 4,
@@ -187,6 +187,18 @@
  ],
  "actividad": [
   {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-07T01:15:20Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47727806448"
+  },
+  {
    "nombre": "Calendario web (despliegue)",
    "workflow": "calendario-web.yml",
    "estado": "ok",
@@ -222,12 +234,12 @@
   {
    "nombre": "Agente diseñador (web)",
    "workflow": "agente-web.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "cambio en el repo",
    "donde": "GitHub",
    "inicio": "2026-12-07T01:08:08Z",
-   "fin": null,
-   "ahora": "Clave de Gemini en el Worker",
+   "fin": "2026-12-07T01:09:11Z",
+   "ahora": null,
    "pasos": [
     {
      "paso": "Secrets presentes (sin mostrar valores)",
@@ -256,6 +268,10 @@
     {
      "paso": "Desplegar",
      "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47726983247"
@@ -263,11 +279,11 @@
   {
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-07T01:08:05Z",
-   "fin": null,
+   "fin": "2026-12-07T01:09:06Z",
    "ahora": null,
    "pasos": [
     {
@@ -564,23 +580,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47708183775"
-  },
-  {
-   "nombre": "Lectura de redes (VPS)",
-   "workflow": "redes.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-06T21:30:03Z",
-   "fin": "2026-12-06T21:31:12Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Leer IG y TikTok",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47704262948"
   }
  ],
  "vps": {
