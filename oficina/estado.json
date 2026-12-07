@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:00:45Z",
+ "actualizado": "2026-12-07T21:09:02Z",
  "pendientes_telegram": {
   "piezas": 9,
   "lotes": 4,
@@ -97,11 +97,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-07T20:08:35Z",
+    "cuando": "2026-12-07T21:08:36Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47907780067"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47919362384"
    },
-   "proxima": "2026-12-07T21:05:00Z",
+   "proxima": "2026-12-07T22:05:00Z",
    "notas": []
   },
   {
@@ -178,10 +178,10 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-07T21:05:00Z",
+   "proxima": "2026-12-07T22:05:00Z",
    "notas": [
-    "5 posteo(s) aprobados para las próximas 24 h",
-    "3 publicado(s) hoy"
+    "4 posteo(s) aprobados para las próximas 24 h",
+    "4 publicado(s) hoy"
    ]
   }
  ],
@@ -190,13 +190,46 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-07T20:59:37Z",
+   "inicio": "2026-12-07T21:08:04Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47917720273"
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47919362384"
   },
   {
    "nombre": "Publicar cola",
@@ -606,20 +639,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-07T20:40:01Z",
+  "actualizado": "2026-12-07T21:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1080.0,
+  "encendido_horas": 1080.5,
   "carga": [
-   3.03,
-   3.94,
-   4.3
+   4.56,
+   4.9,
+   4.66
   ],
-  "memoria_pct": 29,
+  "memoria_pct": 33,
   "disco_pct": 53,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-07T21:05:00Z",
+    "despachado": "2026-12-07T21:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-07T20:05:00Z",
@@ -715,13 +755,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-07T08:05:00Z",
     "despachado": "2026-12-07T08:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-07T07:05:00Z",
-    "despachado": "2026-12-07T07:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
