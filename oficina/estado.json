@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-07T23:14:07Z",
+ "actualizado": "2026-12-07T23:32:24Z",
  "pendientes_telegram": {
   "piezas": 9,
   "lotes": 4,
   "productos": 0,
   "otros": 2
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -69,9 +69,9 @@
    "motor": "Claude",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-06T23:19:31Z",
+    "cuando": "2026-12-07T23:19:09Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47715166604"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47942658727"
    },
    "proxima": "2026-12-08T23:13:00Z",
    "notas": []
@@ -176,8 +176,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "fallo",
+   "ultima": {
+    "cuando": "2026-12-07T23:14:12Z",
+    "resultado": "cancelled",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47942152602"
+   },
    "proxima": "2026-12-08T00:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
@@ -187,16 +191,61 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Gerente de marketing (diario)",
+   "workflow": "gerente.yml",
    "estado": "corriendo",
    "quien": "cron de GitHub",
    "donde": "GitHub",
-   "inicio": "2026-12-07T23:13:10Z",
+   "inicio": "2026-12-07T23:17:22Z",
    "fin": null,
    "ahora": null,
    "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47942152602"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47942872526"
+  },
+  {
+   "nombre": "Evaluar piezas",
+   "workflow": "evaluar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-07T23:16:05Z",
+   "fin": "2026-12-07T23:31:12Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
+     "ok": true
+    },
+    {
+     "paso": "Huecos en la cola",
+     "ok": true
+    },
+    {
+     "paso": "Piezas a evaluar",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador",
+     "ok": true
+    },
+    {
+     "paso": "Para rehacer (1)",
+     "ok": true
+    },
+    {
+     "paso": "Rehacer (1)",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador (2)",
+     "ok": true
+    },
+    {
+     "paso": "Para rehacer (2)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47942658727"
   },
   {
    "nombre": "Publicar cola",
@@ -574,68 +623,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47874952611"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-07T16:28:07Z",
-   "fin": "2026-12-07T16:29:14Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Secrets presentes (sin mostrar valores)",
-     "ok": true
-    },
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47866798379"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-07T23:08:01Z",
+  "actualizado": "2026-12-07T23:16:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1082.5,
+  "encendido_horas": 1082.6,
   "carga": [
-   0.24,
-   0.43,
-   0.7
+   0.41,
+   0.33,
+   0.51
   ],
   "memoria_pct": 20,
   "disco_pct": 52,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "evaluar.yml",
+    "horario": "2026-12-07T23:13:00Z",
+    "despachado": "2026-12-07T23:16:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-07T23:05:00Z",
@@ -731,13 +742,6 @@
     "workflow": "diario.yml",
     "horario": "2026-12-07T12:17:00Z",
     "despachado": "2026-12-07T12:20:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-07T12:05:00Z",
-    "despachado": "2026-12-07T12:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
