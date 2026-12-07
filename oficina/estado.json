@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-07T12:21:00Z",
+ "actualizado": "2026-12-07T12:24:48Z",
  "pendientes_telegram": {
   "piezas": 10,
   "lotes": 4,
   "productos": 0,
   "otros": 2
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -123,10 +123,16 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-07T12:22:09Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47818981366"
+   },
    "proxima": "2026-12-08T12:17:00Z",
-   "notas": []
+   "notas": [
+    "La última vez lo cubrió Claude (Gemini no estaba o falló)"
+   ]
   },
   {
    "id": "antigravity",
@@ -180,7 +186,7 @@
    },
    "proxima": "2026-12-07T13:05:00Z",
    "notas": [
-    "4 posteo(s) aprobados para las próximas 24 h",
+    "7 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
    ]
   }
@@ -206,6 +212,22 @@
     },
     {
      "paso": "Fuentes del día",
+     "ok": true
+    },
+    {
+     "paso": "Noticias (Gemini)",
+     "ok": true
+    },
+    {
+     "paso": "Noticias (Claude, si Gemini no está o falló)",
+     "ok": true
+    },
+    {
+     "paso": "Respuestas del día (Claude)",
+     "ok": true
+    },
+    {
+     "paso": "Validar el tuit automático",
      "ok": true
     }
    ],
