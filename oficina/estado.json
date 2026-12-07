@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T11:09:01Z",
+ "actualizado": "2026-12-07T12:04:03Z",
  "pendientes_telegram": {
   "piezas": 11,
   "lotes": 4,
@@ -190,10 +190,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-07T12:02:59Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47816062373"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-07T11:08:03Z",
-   "fin": null,
+   "fin": "2026-12-07T11:09:05Z",
    "ahora": null,
    "pasos": [
     {
@@ -668,66 +680,21 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47726983283"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-07T01:08:08Z",
-   "fin": "2026-12-07T01:09:11Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Secrets presentes (sin mostrar valores)",
-     "ok": true
-    },
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47726983247"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-07T11:08:01Z",
+  "actualizado": "2026-12-07T11:38:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1070.5,
+  "encendido_horas": 1071.0,
   "carga": [
-   0.51,
-   0.46,
-   0.38
+   0.89,
+   1.3,
+   0.94
   ],
   "memoria_pct": 20,
-  "disco_pct": 43,
+  "disco_pct": 44,
   "runner": "libre",
   "despachos": [
    {
