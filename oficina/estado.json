@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T20:09:02Z",
+ "actualizado": "2026-12-07T21:00:45Z",
  "pendientes_telegram": {
   "piezas": 9,
   "lotes": 4,
@@ -190,10 +190,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-07T20:59:37Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47917720273"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-07T20:08:04Z",
-   "fin": null,
+   "fin": "2026-12-07T20:09:06Z",
    "ahora": null,
    "pasos": [
     {
@@ -591,37 +603,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47838183560"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-07T14:05:55Z",
-   "fin": "2026-12-07T14:06:27Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.seo_tienda exportar",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47837835811"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-07T20:08:02Z",
+  "actualizado": "2026-12-07T20:40:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1079.5,
+  "encendido_horas": 1080.0,
   "carga": [
-   5.13,
-   4.5,
-   4.24
+   3.03,
+   3.94,
+   4.3
   ],
-  "memoria_pct": 31,
+  "memoria_pct": 29,
   "disco_pct": 53,
   "runner": "libre",
   "despachos": [
