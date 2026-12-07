@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T08:09:16Z",
+ "actualizado": "2026-12-07T08:50:22Z",
  "pendientes_telegram": {
   "piezas": 11,
   "lotes": 4,
@@ -190,10 +190,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-07T08:49:19Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47783922082"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-07T08:08:03Z",
-   "fin": null,
+   "fin": "2026-12-07T08:09:21Z",
    "ahora": null,
    "pasos": [
     {
@@ -640,35 +652,18 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47722666729"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-07T00:28:49Z",
-   "fin": "2026-12-07T00:30:46Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.precios_tienda aplicar \"$CSV\"",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47722663972"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-07T08:08:01Z",
+  "actualizado": "2026-12-07T08:38:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1067.5,
+  "encendido_horas": 1068.0,
   "carga": [
-   0.32,
-   0.29,
-   0.27
+   0.24,
+   0.26,
+   0.25
   ],
   "memoria_pct": 20,
   "disco_pct": 43,
