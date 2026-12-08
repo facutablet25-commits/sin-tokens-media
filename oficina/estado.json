@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T22:09:26Z",
+ "actualizado": "2026-12-08T22:17:02Z",
  "pendientes_telegram": {
   "piezas": 8,
   "lotes": 4,
@@ -109,13 +109,9 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-07T22:18:35Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47932192186"
-   },
-   "proxima": "2026-12-08T22:13:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-09T22:13:00Z",
    "notas": []
   },
   {
@@ -176,8 +172,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-08T22:09:32Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48172988412"
+   },
    "proxima": "2026-12-08T23:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
@@ -187,13 +187,38 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Gerente de marketing (diario)",
+   "workflow": "gerente.yml",
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-08T22:08:04Z",
+   "inicio": "2026-12-08T22:16:05Z",
    "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Métricas de X de los últimos 2 días",
+     "ok": true
+    },
+    {
+     "paso": "Tuits contra la mediana propia",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48174493456"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-08T22:08:04Z",
+   "fin": "2026-12-08T22:09:32Z",
    "ahora": null,
    "pasos": [
     {
@@ -636,40 +661,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48077837240"
-  },
-  {
-   "nombre": "Programador (tareas de código sin la PC)",
-   "workflow": "programador.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-08T13:26:06Z",
-   "fin": "2026-12-08T13:26:35Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Próxima tarea pendiente",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48070101257"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-08T22:08:01Z",
+  "actualizado": "2026-12-08T22:16:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1105.5,
+  "encendido_horas": 1105.6,
   "carga": [
-   0.82,
-   0.53,
-   0.48
+   3.85,
+   2.69,
+   1.48
   ],
-  "memoria_pct": 20,
-  "disco_pct": 48,
+  "memoria_pct": 35,
+  "disco_pct": 49,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "gerente.yml",
+    "horario": "2026-12-08T22:13:00Z",
+    "despachado": "2026-12-08T22:16:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-08T22:05:00Z",
@@ -765,13 +780,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-08T11:05:00Z",
     "despachado": "2026-12-08T11:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-08T10:05:00Z",
-    "despachado": "2026-12-08T10:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
