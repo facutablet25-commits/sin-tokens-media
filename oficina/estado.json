@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T02:09:08Z",
+ "actualizado": "2026-12-08T03:01:12Z",
  "pendientes_telegram": {
   "piezas": 8,
   "lotes": 4,
@@ -181,7 +181,7 @@
    "proxima": "2026-12-08T03:05:00Z",
    "notas": [
     "1 posteo(s) aprobados para las próximas 24 h",
-    "7 publicado(s) hoy"
+    "0 publicado(s) hoy"
    ]
   }
  ],
@@ -190,10 +190,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-08T03:00:01Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47975277539"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-08T02:08:03Z",
-   "fin": null,
+   "fin": "2026-12-08T02:09:14Z",
    "ahora": null,
    "pasos": [
     {
@@ -607,66 +619,21 @@
    "ahora": null,
    "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47899573745"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-07T19:08:04Z",
-   "fin": "2026-12-07T19:09:20Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    },
-    {
-     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47898779265"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-08T02:08:01Z",
+  "actualizado": "2026-12-08T02:38:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1085.5,
+  "encendido_horas": 1086.0,
   "carga": [
-   0.47,
-   0.38,
-   0.92
+   2.52,
+   2.99,
+   2.46
   ],
-  "memoria_pct": 20,
-  "disco_pct": 38,
+  "memoria_pct": 34,
+  "disco_pct": 39,
   "runner": "libre",
   "despachos": [
    {
