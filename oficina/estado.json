@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T22:01:01Z",
+ "actualizado": "2026-12-08T22:09:26Z",
  "pendientes_telegram": {
   "piezas": 8,
   "lotes": 4,
@@ -97,11 +97,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-08T21:08:37Z",
+    "cuando": "2026-12-08T22:08:57Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48161690331"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48172988412"
    },
-   "proxima": "2026-12-08T22:05:00Z",
+   "proxima": "2026-12-08T23:05:00Z",
    "notas": []
   },
   {
@@ -178,7 +178,7 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-08T22:05:00Z",
+   "proxima": "2026-12-08T23:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
     "5 publicado(s) hoy"
@@ -190,13 +190,46 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-08T21:59:49Z",
+   "inicio": "2026-12-08T22:08:04Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48171401290"
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48172988412"
   },
   {
    "nombre": "Lectura de redes (VPS)",
@@ -623,20 +656,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-08T21:30:02Z",
+  "actualizado": "2026-12-08T22:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1104.8,
+  "encendido_horas": 1105.5,
   "carga": [
-   0.48,
-   0.6,
-   0.62
+   0.82,
+   0.53,
+   0.48
   ],
-  "memoria_pct": 19,
-  "disco_pct": 47,
+  "memoria_pct": 20,
+  "disco_pct": 48,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-08T22:05:00Z",
+    "despachado": "2026-12-08T22:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "redes.yml",
     "horario": "2026-12-08T21:27:00Z",
@@ -732,13 +772,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-08T10:05:00Z",
     "despachado": "2026-12-08T10:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-08T09:05:00Z",
-    "despachado": "2026-12-08T09:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
