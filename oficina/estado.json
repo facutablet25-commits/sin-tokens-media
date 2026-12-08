@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T16:09:45Z",
+ "actualizado": "2026-12-08T16:10:59Z",
  "pendientes_telegram": {
   "piezas": 8,
   "lotes": 4,
@@ -201,12 +201,12 @@
   {
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-08T16:08:04Z",
-   "fin": null,
-   "ahora": "Cola de Antigravity (de a una tarea, sin tokens)",
+   "fin": "2026-12-08T16:09:51Z",
+   "ahora": null,
    "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48102104165"
   },
