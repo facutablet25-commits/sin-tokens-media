@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T22:16:53Z",
+ "actualizado": "2026-12-09T22:17:46Z",
  "pendientes_telegram": {
   "piezas": 5,
   "lotes": 4,
@@ -109,12 +109,8 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-08T22:18:13Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48174493456"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-10T22:13:00Z",
    "notas": []
   },
@@ -176,8 +172,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "fallo",
+   "ultima": {
+    "cuando": "2026-12-09T22:16:58Z",
+    "resultado": "cancelled",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48418306275"
+   },
    "proxima": "2026-12-09T23:05:00Z",
    "notas": [
     "1 posteo(s) aprobados para las próximas 24 h",
@@ -195,20 +195,21 @@
    "inicio": "2026-12-09T22:16:06Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Métricas de X de los últimos 2 días",
+     "ok": true
+    },
+    {
+     "paso": "Tuits contra la mediana propia",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48418337226"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "corriendo",
-   "quien": "cron de GitHub",
-   "donde": "GitHub",
-   "inicio": "2026-12-09T22:15:56Z",
-   "fin": null,
-   "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48418306275"
   },
   {
    "nombre": "Publicar cola",
@@ -607,6 +608,51 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48312236672"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-09T13:08:04Z",
+   "fin": "2026-12-09T13:09:22Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48308939954"
   }
  ],
  "vps": {
