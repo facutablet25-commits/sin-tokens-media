@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T13:54:20Z",
+ "actualizado": "2026-12-10T13:57:36Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -27,8 +27,12 @@
    "nombre": "Copy",
    "rol": "Escribe los textos de los posteos",
    "motor": "Claude",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-10T13:57:05Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48560864491"
+   },
    "proxima": "2026-12-11T03:07:00Z",
    "notas": []
   },
@@ -37,12 +41,8 @@
    "nombre": "Formatos",
    "rol": "Arma fotos, carruseles e historias",
    "motor": "Claude",
-   "estado": "esperando-ok",
-   "ultima": {
-    "cuando": "2026-12-04T03:16:10Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47257114782"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-11T03:07:00Z",
    "notas": [
     "2 foto(s)/video(s) esperando tu OK en Telegram"
@@ -191,16 +191,16 @@
  ],
  "actividad": [
   {
-   "nombre": "Contenido semanal",
-   "workflow": "contenido.yml",
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
    "estado": "corriendo",
-   "quien": "a mano",
+   "quien": "cron de GitHub",
    "donde": "GitHub",
-   "inicio": "2026-12-10T13:51:02Z",
+   "inicio": "2026-12-10T13:57:01Z",
    "fin": null,
    "ahora": null,
    "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48560870971"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48562003735"
   },
   {
    "nombre": "Contenido semanal",
@@ -226,6 +226,10 @@
     },
     {
      "paso": "Research",
+     "ok": true
+    },
+    {
+     "paso": "Copy",
      "ok": true
     }
    ],
@@ -635,15 +639,15 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-10T13:26:01Z",
+  "actualizado": "2026-12-10T13:56:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1144.8,
+  "encendido_horas": 1145.3,
   "carga": [
-   0.07,
-   0.27,
-   0.95
+   1.04,
+   1.0,
+   0.76
   ],
   "memoria_pct": 21,
   "disco_pct": 46,
