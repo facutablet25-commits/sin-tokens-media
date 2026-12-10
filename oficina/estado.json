@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T16:10:31Z",
+ "actualizado": "2026-12-10T16:16:02Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -27,8 +27,12 @@
    "nombre": "Copy",
    "rol": "Escribe los textos de los posteos",
    "motor": "Claude",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-10T16:15:29Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48588742430"
+   },
    "proxima": "2026-12-11T03:07:00Z",
    "notas": []
   },
@@ -37,12 +41,8 @@
    "nombre": "Formatos",
    "rol": "Arma fotos, carruseles e historias",
    "motor": "Claude",
-   "estado": "esperando-ok",
-   "ultima": {
-    "cuando": "2026-12-10T15:21:11Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48577346616"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-11T03:07:00Z",
    "notas": [
     "2 foto(s)/video(s) esperando tu OK en Telegram"
@@ -222,6 +222,10 @@
     },
     {
      "paso": "Research",
+     "ok": true
+    },
+    {
+     "paso": "Copy",
      "ok": true
     }
    ],
