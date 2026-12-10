@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T16:44:24Z",
+ "actualizado": "2026-12-10T17:19:39Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,11 +101,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-10T16:43:52Z",
+    "cuando": "2026-12-10T17:19:04Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48588864104"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48602157368"
    },
-   "proxima": "2026-12-10T17:05:00Z",
+   "proxima": "2026-12-10T18:05:00Z",
    "notas": []
   },
   {
@@ -182,7 +182,7 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-10T17:05:00Z",
+   "proxima": "2026-12-10T18:05:00Z",
    "notas": [
     "2 posteo(s) aprobados para las próximas 24 h",
     "1 publicado(s) hoy"
@@ -196,8 +196,53 @@
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-10T16:08:04Z",
+   "inicio": "2026-12-10T17:18:04Z",
    "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48602157368"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-10T16:08:04Z",
+   "fin": "2026-12-10T16:44:30Z",
    "ahora": null,
    "pasos": [
     {
@@ -600,68 +645,65 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48556216536"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-10T13:08:04Z",
-   "fin": "2026-12-10T13:09:23Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    },
-    {
-     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48552912015"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-10T16:38:01Z",
+  "actualizado": "2026-12-10T17:18:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1148.0,
+  "encendido_horas": 1148.6,
   "carga": [
-   1.14,
-   0.74,
-   0.62
+   0.68,
+   0.58,
+   0.59
   ],
-  "memoria_pct": 21,
+  "memoria_pct": 23,
   "disco_pct": 47,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-10T17:05:00Z",
+    "despachado": "2026-12-10T17:18:02Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-10T17:05:00Z",
+    "despachado": "2026-12-10T17:16:01Z",
+    "por": "reloj del VPS",
+    "ok": false
+   },
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-10T17:05:00Z",
+    "despachado": "2026-12-10T17:14:01Z",
+    "por": "reloj del VPS",
+    "ok": false
+   },
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-10T17:05:00Z",
+    "despachado": "2026-12-10T17:12:01Z",
+    "por": "reloj del VPS",
+    "ok": false
+   },
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-10T17:05:00Z",
+    "despachado": "2026-12-10T17:10:01Z",
+    "por": "reloj del VPS",
+    "ok": false
+   },
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-10T17:05:00Z",
+    "despachado": "2026-12-10T17:08:01Z",
+    "por": "reloj del VPS",
+    "ok": false
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-10T16:05:00Z",
@@ -722,48 +764,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-10T10:05:00Z",
     "despachado": "2026-12-10T10:08:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-10T09:05:00Z",
-    "despachado": "2026-12-10T09:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-10T08:05:00Z",
-    "despachado": "2026-12-10T08:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-10T07:05:00Z",
-    "despachado": "2026-12-10T07:08:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-10T06:05:00Z",
-    "despachado": "2026-12-10T06:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-10T05:05:00Z",
-    "despachado": "2026-12-10T05:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-10T04:05:00Z",
-    "despachado": "2026-12-10T04:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
