@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T11:09:08Z",
+ "actualizado": "2026-12-10T11:49:26Z",
  "pendientes_telegram": {
   "piezas": 5,
   "lotes": 4,
@@ -190,10 +190,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-10T11:48:22Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48539079201"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-10T11:08:03Z",
-   "fin": null,
+   "fin": "2026-12-10T11:09:14Z",
    "ahora": null,
    "pasos": [
     {
@@ -680,65 +692,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48445805918"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-10T00:08:05Z",
-   "fin": "2026-12-10T00:09:13Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    },
-    {
-     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48436933224"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-10T11:08:01Z",
+  "actualizado": "2026-12-10T11:38:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1142.5,
+  "encendido_horas": 1143.0,
   "carga": [
-   0.63,
-   0.45,
-   0.44
+   0.42,
+   0.47,
+   0.43
   ],
-  "memoria_pct": 22,
+  "memoria_pct": 21,
   "disco_pct": 45,
   "runner": "libre",
   "despachos": [
