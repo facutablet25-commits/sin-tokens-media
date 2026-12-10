@@ -1,18 +1,25 @@
 {
- "actualizado": "2026-12-10T19:38:02Z",
+ "actualizado": "2026-12-10T20:08:02Z",
  "reloj": "activo",
  "cada_min": 2,
  "host": "srv2052135",
- "encendido_horas": 1151.0,
+ "encendido_horas": 1151.5,
  "carga": [
-  0.12,
-  0.36,
-  0.42
+  0.7,
+  0.55,
+  0.49
  ],
  "memoria_pct": 22,
  "disco_pct": 47,
  "runner": "libre",
  "despachos": [
+  {
+   "workflow": "publicar.yml",
+   "horario": "2026-12-10T20:05:00Z",
+   "despachado": "2026-12-10T20:08:02Z",
+   "por": "reloj del VPS",
+   "ok": true
+  },
   {
    "workflow": "publicar.yml",
    "horario": "2026-12-10T19:05:00Z",
@@ -108,13 +115,6 @@
    "workflow": "diario.yml",
    "horario": "2026-12-10T12:17:00Z",
    "despachado": "2026-12-10T12:20:01Z",
-   "por": "reloj del VPS",
-   "ok": true
-  },
-  {
-   "workflow": "publicar.yml",
-   "horario": "2026-12-10T12:05:00Z",
-   "despachado": "2026-12-10T12:08:01Z",
    "por": "reloj del VPS",
    "ok": true
   }
