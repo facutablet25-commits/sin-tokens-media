@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T19:09:26Z",
+ "actualizado": "2026-12-10T19:29:39Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -194,10 +194,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-10T19:28:19Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48628501621"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-10T19:08:04Z",
-   "fin": null,
+   "fin": "2026-12-10T19:09:30Z",
    "ahora": null,
    "pasos": [
     {
@@ -660,23 +672,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48564146638"
-  },
-  {
-   "nombre": "Configuración (manual)",
-   "workflow": "configuracion.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-10T14:06:10Z",
-   "fin": "2026-12-10T14:06:57Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run REF=$(ls fotos/remeras/pagina-web/*.jpg fotos/tienda/remeras/*.jpg 2>/dev/null | head -1)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48563775902"
   }
  ],
  "vps": {
