@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T21:09:49Z",
+ "actualizado": "2026-12-10T21:21:46Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -194,10 +194,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-10T21:20:12Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48650173840"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-10T21:08:03Z",
-   "fin": null,
+   "fin": "2026-12-10T21:09:54Z",
    "ahora": null,
    "pasos": [
     {
@@ -660,51 +672,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48568942358"
-  },
-  {
-   "nombre": "Contenido semanal",
-   "workflow": "contenido.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-10T14:16:29Z",
-   "fin": "2026-12-10T15:10:42Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
-     "ok": true
-    },
-    {
-     "paso": "Semana a armar",
-     "ok": true
-    },
-    {
-     "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
-     "ok": true
-    },
-    {
-     "paso": "Research",
-     "ok": true
-    },
-    {
-     "paso": "Copy",
-     "ok": true
-    },
-    {
-     "paso": "Formatos",
-     "ok": true
-    },
-    {
-     "paso": "Video",
-     "ok": true
-    },
-    {
-     "paso": "Pasar a borrador las piezas plan que ya tienen media",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48565784639"
   }
  ],
  "vps": {
