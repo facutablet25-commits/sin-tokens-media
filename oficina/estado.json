@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T13:52:38Z",
+ "actualizado": "2026-12-10T13:54:20Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -13,8 +13,12 @@
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-10T13:53:51Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48560864491"
+   },
    "proxima": "2026-12-11T03:07:00Z",
    "notas": []
   },
@@ -23,12 +27,8 @@
    "nombre": "Copy",
    "rol": "Escribe los textos de los posteos",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-04T03:13:31Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/47257114782"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-11T03:07:00Z",
    "notas": []
   },
@@ -222,6 +222,10 @@
     },
     {
      "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
+     "ok": true
+    },
+    {
+     "paso": "Research",
      "ok": true
     }
    ],
