@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T15:10:33Z",
+ "actualizado": "2026-12-10T15:11:46Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,9 +101,9 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-10T14:12:52Z",
+    "cuando": "2026-12-10T15:11:18Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48564146638"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48576399437"
    },
    "proxima": "2026-12-10T16:05:00Z",
    "notas": []
@@ -203,7 +203,40 @@
    "inicio": "2026-12-10T15:08:04Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48576399437"
   },
   {
@@ -242,11 +275,11 @@
   {
    "nombre": "Contenido semanal",
    "workflow": "contenido.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "a mano",
    "donde": "GitHub",
    "inicio": "2026-12-10T14:16:29Z",
-   "fin": null,
+   "fin": "2026-12-10T15:10:42Z",
    "ahora": null,
    "pasos": [
     {
