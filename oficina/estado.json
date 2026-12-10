@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T15:13:59Z",
+ "actualizado": "2026-12-10T15:15:22Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -13,8 +13,12 @@
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-10T15:14:50Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48577346616"
+   },
    "proxima": "2026-12-11T03:07:00Z",
    "notas": []
   },
@@ -23,12 +27,8 @@
    "nombre": "Copy",
    "rol": "Escribe los textos de los posteos",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-10T14:24:02Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48565784639"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-11T03:07:00Z",
    "notas": []
   },
@@ -191,18 +191,6 @@
  ],
  "actividad": [
   {
-   "nombre": "Programador (tareas de código sin la PC)",
-   "workflow": "programador.yml",
-   "estado": "corriendo",
-   "quien": "cron de GitHub",
-   "donde": "GitHub",
-   "inicio": "2026-12-10T15:13:06Z",
-   "fin": null,
-   "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48577473386"
-  },
-  {
    "nombre": "Contenido semanal",
    "workflow": "contenido.yml",
    "estado": "corriendo",
@@ -222,6 +210,10 @@
     },
     {
      "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
+     "ok": true
+    },
+    {
+     "paso": "Research",
      "ok": true
     }
    ],
@@ -584,6 +576,51 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48544478229"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-10T12:08:03Z",
+   "fin": "2026-12-10T12:09:14Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48542411034"
   }
  ],
  "vps": {
