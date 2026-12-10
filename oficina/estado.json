@@ -1,24 +1,20 @@
 {
- "actualizado": "2026-12-10T16:07:03Z",
+ "actualizado": "2026-12-10T16:09:02Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 3
  },
- "trabajando": 1,
+ "trabajando": 2,
  "agentes": [
   {
    "id": "research",
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-10T15:14:50Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48577346616"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-11T03:07:00Z",
    "notas": []
   },
@@ -194,13 +190,38 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-10T15:46:47Z",
+   "inicio": "2026-12-10T16:08:04Z",
    "fin": null,
    "ahora": null,
    "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48584607881"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48588864104"
+  },
+  {
+   "nombre": "Contenido semanal",
+   "workflow": "contenido.yml",
+   "estado": "corriendo",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-10T16:07:30Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
+     "ok": true
+    },
+    {
+     "paso": "Semana a armar",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48588742430"
   },
   {
    "nombre": "Contenido semanal",
@@ -567,60 +588,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48552912015"
-  },
-  {
-   "nombre": "Noticias y chistes (diario)",
-   "workflow": "diario.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-10T12:20:05Z",
-   "fin": "2026-12-10T12:23:59Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Fuentes del día",
-     "ok": true
-    },
-    {
-     "paso": "Noticias (Gemini)",
-     "ok": true
-    },
-    {
-     "paso": "Respuestas del día (Claude)",
-     "ok": true
-    },
-    {
-     "paso": "Validar el tuit automático",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48544478229"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-10T15:38:02Z",
+  "actualizado": "2026-12-10T16:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1147.0,
+  "encendido_horas": 1147.5,
   "carga": [
-   0.75,
-   0.83,
-   1.78
+   0.38,
+   0.53,
+   0.73
   ],
   "memoria_pct": 20,
   "disco_pct": 47,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-10T16:05:00Z",
+    "despachado": "2026-12-10T16:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-10T15:05:00Z",
@@ -716,13 +707,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-10T04:05:00Z",
     "despachado": "2026-12-10T04:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-10T03:05:00Z",
-    "despachado": "2026-12-10T03:08:02Z",
     "por": "reloj del VPS",
     "ok": true
    }
