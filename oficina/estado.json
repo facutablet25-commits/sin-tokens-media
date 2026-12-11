@@ -1,20 +1,24 @@
 {
- "actualizado": "2026-12-11T03:11:33Z",
+ "actualizado": "2026-12-11T03:22:25Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 3
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-11T03:11:54Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48703753478"
+   },
    "proxima": "2026-12-18T03:07:00Z",
    "notas": []
   },
@@ -210,6 +214,26 @@
     },
     {
      "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
+     "ok": true
+    },
+    {
+     "paso": "Research",
+     "ok": true
+    },
+    {
+     "paso": "Research - motivo de la falla y espera para reintentar",
+     "ok": true
+    },
+    {
+     "paso": "Research (reintento)",
+     "ok": false
+    },
+    {
+     "paso": "Research - avisar si falló dos veces",
+     "ok": true
+    },
+    {
+     "paso": "Pasar a borrador las piezas plan que ya tienen media",
      "ok": true
     }
    ],
