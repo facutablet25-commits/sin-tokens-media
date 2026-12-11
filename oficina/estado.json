@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T04:21:24Z",
+ "actualizado": "2026-12-11T04:25:57Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -41,8 +41,12 @@
    "nombre": "Formatos",
    "rol": "Arma fotos, carruseles e historias",
    "motor": "Claude",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "esperando-ok",
+   "ultima": {
+    "cuando": "2026-12-11T04:25:29Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48703753478"
+   },
    "proxima": "2026-12-18T03:07:00Z",
    "notas": [
     "2 foto(s)/video(s) esperando tu OK en Telegram"
@@ -53,12 +57,8 @@
    "nombre": "Video",
    "rol": "Arma los Reels y TikTok con el molde de ritmo",
    "motor": "Claude Fable",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-10T16:41:30Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48588742430"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-18T03:07:00Z",
    "notas": []
   },
@@ -308,6 +308,10 @@
     },
     {
      "paso": "Copy",
+     "ok": true
+    },
+    {
+     "paso": "Formatos",
      "ok": true
     }
    ],
