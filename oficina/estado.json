@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-11T22:17:08Z",
+ "actualizado": "2026-12-11T22:19:01Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
-  "otros": 3
+  "otros": 4
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -113,8 +113,12 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-11T22:18:36Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48887333835"
+   },
    "proxima": "2026-12-12T22:13:00Z",
    "notas": []
   },
@@ -210,6 +214,10 @@
     },
     {
      "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    },
+    {
+     "paso": "Gerente (diario)",
      "ok": true
     }
    ],
