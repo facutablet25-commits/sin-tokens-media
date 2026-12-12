@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T05:09:32Z",
+ "actualizado": "2026-12-12T05:32:31Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -194,10 +194,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-12T05:31:24Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48936651648"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-12T05:08:03Z",
-   "fin": null,
+   "fin": "2026-12-12T05:09:36Z",
    "ahora": null,
    "pasos": [
     {
@@ -640,31 +652,6 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48895202949"
-  },
-  {
-   "nombre": "Vendedor proactivo en X",
-   "workflow": "vendedor.yml",
-   "estado": "fallo",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-11T22:40:05Z",
-   "fin": "2026-12-11T22:40:56Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Buscar oportunidades en X",
-     "ok": false
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48891091740"
   }
  ],
  "vps": {
