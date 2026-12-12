@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T14:09:13Z",
+ "actualizado": "2026-12-12T15:09:00Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,11 +101,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-12T14:08:52Z",
+    "cuando": "2026-12-12T15:08:29Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48983603579"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48989485822"
    },
-   "proxima": "2026-12-12T15:05:00Z",
+   "proxima": "2026-12-12T16:05:00Z",
    "notas": []
   },
   {
@@ -168,12 +168,8 @@
    "nombre": "Programador",
    "rol": "Respaldo de Antigravity: hace una tarea de código si lleva 24 h sin hacerse",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-12T13:26:49Z",
-    "resultado": "sin-trabajo",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48979638682"
-   },
+   "estado": "sin-datos",
+   "ultima": null,
    "proxima": "2026-12-13T13:23:00Z",
    "notas": [
     "En espera: es el respaldo de Antigravity. Toma una tarea solo si lleva 24 h sin hacerse y no es de las que hace únicamente Antigravity"
@@ -186,9 +182,9 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-12T15:05:00Z",
+   "proxima": "2026-12-12T16:05:00Z",
    "notas": [
-    "4 posteo(s) aprobados para las próximas 24 h",
+    "5 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
    ]
   }
@@ -198,10 +194,80 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-12T15:07:37Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48989485822"
+  },
+  {
+   "nombre": "Feedback del calendario",
+   "workflow": "feedback.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "GitHub",
+   "inicio": "2026-12-12T14:54:40Z",
+   "fin": "2026-12-12T14:56:38Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "¿Hay feedback?",
+     "ok": true
+    },
+    {
+     "paso": "Agente de feedback",
+     "ok": true
+    },
+    {
+     "paso": "Lo que quedó sin responder",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48988177953"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-12T14:08:04Z",
-   "fin": null,
+   "fin": "2026-12-12T14:09:17Z",
    "ahora": null,
    "pasos": [
     {
@@ -579,111 +645,21 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48950593272"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-12T07:08:03Z",
-   "fin": "2026-12-12T07:09:32Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    },
-    {
-     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48945284788"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-12T06:08:02Z",
-   "fin": "2026-12-12T06:09:30Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    },
-    {
-     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48939914335"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-12T14:08:01Z",
+  "actualizado": "2026-12-12T15:08:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1193.5,
+  "encendido_horas": 1194.5,
   "carga": [
-   3.9,
-   4.01,
-   3.28
+   0.63,
+   0.43,
+   0.87
   ],
-  "memoria_pct": 31,
-  "disco_pct": 48,
+  "memoria_pct": 19,
+  "disco_pct": 49,
   "runner": "libre",
   "despachos": [
    {
