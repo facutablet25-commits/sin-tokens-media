@@ -1,24 +1,20 @@
 {
- "actualizado": "2026-12-12T15:22:02Z",
+ "actualizado": "2026-12-12T15:23:33Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-11T04:12:02Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48703753478"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-18T03:07:00Z",
    "notas": []
   },
@@ -203,29 +199,21 @@
    "inicio": "2026-12-12T15:20:41Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48990826334"
-  },
-  {
-   "nombre": "Contenido semanal",
-   "workflow": "contenido.yml",
-   "estado": "corriendo",
-   "quien": "a mano",
-   "donde": "GitHub",
-   "inicio": "2026-12-12T15:20:37Z",
-   "fin": null,
-   "ahora": null,
    "pasos": [
     {
      "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
-     "ok": false
+     "ok": true
     },
     {
-     "paso": "Pasar a borrador las piezas plan que ya tienen media",
+     "paso": "Semana a armar",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
      "ok": true
     }
    ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48990819026"
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48990826334"
   },
   {
    "nombre": "Vendedor proactivo en X",
@@ -572,6 +560,51 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48966902835"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-12T10:08:03Z",
+   "fin": "2026-12-12T10:09:33Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    },
+    {
+     "paso": "Feedback del calendario sin atender (respaldo del disparo del Worker)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48961446852"
   }
  ],
  "vps": {
