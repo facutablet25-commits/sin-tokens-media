@@ -1,24 +1,20 @@
 {
- "actualizado": "2026-12-12T15:40:57Z",
+ "actualizado": "2026-12-12T15:42:38Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-12T15:24:23Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48990826334"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-18T03:07:00Z",
    "notas": []
   },
@@ -203,17 +199,30 @@
    "inicio": "2026-12-12T15:26:34Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
+     "ok": true
+    },
+    {
+     "paso": "Semana a armar",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
   },
   {
    "nombre": "Contenido semanal",
    "workflow": "contenido.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "a mano",
    "donde": "GitHub",
    "inicio": "2026-12-12T15:20:41Z",
-   "fin": null,
+   "fin": "2026-12-12T15:41:03Z",
    "ahora": null,
    "pasos": [
     {
