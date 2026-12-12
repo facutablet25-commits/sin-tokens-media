@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-12T15:27:40Z",
+ "actualizado": "2026-12-12T15:40:57Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -57,8 +57,12 @@
    "nombre": "Video",
    "rol": "Arma los Reels y TikTok con el molde de ritmo",
    "motor": "Claude Fable",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-12T15:40:35Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48990826334"
+   },
    "proxima": "2026-12-18T03:07:00Z",
    "notas": []
   },
@@ -234,6 +238,14 @@
     },
     {
      "paso": "Formatos",
+     "ok": true
+    },
+    {
+     "paso": "Video",
+     "ok": true
+    },
+    {
+     "paso": "Pasar a borrador las piezas plan que ya tienen media",
      "ok": true
     }
    ],
@@ -587,15 +599,15 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-12T15:10:02Z",
+  "actualizado": "2026-12-12T15:40:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1194.5,
+  "encendido_horas": 1195.0,
   "carga": [
-   0.44,
-   0.4,
-   0.8
+   1.26,
+   0.66,
+   0.56
   ],
   "memoria_pct": 19,
   "disco_pct": 49,
