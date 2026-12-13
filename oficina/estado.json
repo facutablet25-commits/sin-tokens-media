@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T22:12:44Z",
+ "actualizado": "2026-12-13T22:17:38Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -113,13 +113,9 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-12T22:18:40Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49033258655"
-   },
-   "proxima": "2026-12-13T22:13:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-14T22:13:00Z",
    "notas": []
   },
   {
@@ -181,8 +177,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "fallo",
+   "ultima": {
+    "cuando": "2026-12-13T22:12:49Z",
+    "resultado": "cancelled",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49170774559"
+   },
    "proxima": "2026-12-13T23:05:00Z",
    "notas": [
     "4 posteo(s) aprobados para las próximas 24 h",
@@ -192,16 +192,29 @@
  ],
  "actividad": [
   {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
+   "nombre": "Gerente de marketing (diario)",
+   "workflow": "gerente.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-13T22:11:10Z",
+   "inicio": "2026-12-13T22:16:03Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49170774559"
+   "pasos": [
+    {
+     "paso": "Métricas de X de los últimos 2 días",
+     "ok": true
+    },
+    {
+     "paso": "Tuits contra la mediana propia",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49171305713"
   },
   {
    "nombre": "Publicar cola",
@@ -656,20 +669,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-13T22:08:01Z",
+  "actualizado": "2026-12-13T22:16:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1225.5,
+  "encendido_horas": 1225.6,
   "carga": [
-   0.3,
    0.43,
-   0.44
+   0.41,
+   0.43
   ],
-  "memoria_pct": 20,
+  "memoria_pct": 18,
   "disco_pct": 51,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "gerente.yml",
+    "horario": "2026-12-13T22:13:00Z",
+    "despachado": "2026-12-13T22:16:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-13T22:05:00Z",
@@ -765,13 +785,6 @@
     "workflow": "semanal.yml",
     "horario": "2026-12-13T12:11:00Z",
     "despachado": "2026-12-13T12:14:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-13T12:05:00Z",
-    "despachado": "2026-12-13T12:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
