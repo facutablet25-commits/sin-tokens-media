@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-13T12:25:27Z",
+ "actualizado": "2026-12-13T12:26:22Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -127,8 +127,12 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-13T12:25:54Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49108743709"
+   },
    "proxima": "2026-12-14T12:17:00Z",
    "notas": []
   },
@@ -142,6 +146,7 @@
    "proxima": null,
    "notas": [
     "0003: fotos base de modelos con remera lisa (imágenes del plan AI Pro) (pendiente)",
+    "0009: `cola.proxima_semana` elige la semana con piezas plan sin producir más cercana (pendiente)",
     "Corre en la PC de Facu: acá se ve solo cuando abre un PR"
    ]
   },
@@ -184,7 +189,7 @@
    },
    "proxima": "2026-12-13T13:05:00Z",
    "notas": [
-    "5 posteo(s) aprobados para las próximas 24 h",
+    "6 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
    ]
   }
@@ -210,6 +215,14 @@
     },
     {
      "paso": "Fuentes del día",
+     "ok": true
+    },
+    {
+     "paso": "Noticias (Gemini)",
+     "ok": true
+    },
+    {
+     "paso": "Validar el tuit automático",
      "ok": true
     }
    ],
