@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:23:56Z",
+ "actualizado": "2026-12-14T19:09:56Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,11 +101,11 @@
    "motor": "script",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-14T18:09:45Z",
+    "cuando": "2026-12-14T19:09:12Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49356365658"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49368729963"
    },
-   "proxima": "2026-12-14T19:05:00Z",
+   "proxima": "2026-12-14T20:05:00Z",
    "notas": []
   },
   {
@@ -187,7 +187,7 @@
    "motor": "script",
    "estado": "corriendo",
    "ultima": null,
-   "proxima": "2026-12-14T19:05:00Z",
+   "proxima": "2026-12-14T20:05:00Z",
    "notas": [
     "7 posteo(s) aprobados para las próximas 24 h",
     "5 publicado(s) hoy"
@@ -199,13 +199,46 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
-   "quien": "cron de GitHub",
+   "quien": "reloj del VPS",
    "donde": "GitHub",
-   "inicio": "2026-12-14T18:22:39Z",
+   "inicio": "2026-12-14T19:08:03Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49359392735"
+   "pasos": [
+    {
+     "paso": "Respuestas de Telegram",
+     "ok": true
+    },
+    {
+     "paso": "Run python -m sintokens.publicar",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Tiendanube",
+     "ok": true
+    },
+    {
+     "paso": "Ventas nuevas en Mercado Libre",
+     "ok": true
+    },
+    {
+     "paso": "Vigía (salud del sistema, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
+     "ok": true
+    },
+    {
+     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
+     "ok": true
+    },
+    {
+     "paso": "Calendario web (estado/calendario.json)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49368729963"
   },
   {
    "nombre": "Publicar cola",
@@ -608,20 +641,27 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-14T18:08:01Z",
+  "actualizado": "2026-12-14T19:08:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1245.5,
+  "encendido_horas": 1246.5,
   "carga": [
-   4.7,
-   3.89,
-   3.86
+   3.7,
+   4.39,
+   4.01
   ],
-  "memoria_pct": 30,
+  "memoria_pct": 27,
   "disco_pct": 53,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "publicar.yml",
+    "horario": "2026-12-14T19:05:00Z",
+    "despachado": "2026-12-14T19:08:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-14T18:05:00Z",
@@ -717,13 +757,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-14T08:05:00Z",
     "despachado": "2026-12-14T08:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-14T07:05:00Z",
-    "despachado": "2026-12-14T07:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
