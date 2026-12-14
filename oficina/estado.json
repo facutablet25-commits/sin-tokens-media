@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-14T23:10:07Z",
+ "actualizado": "2026-12-14T23:35:17Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 1,
+ "trabajando": 0,
  "agentes": [
   {
    "id": "research",
@@ -73,11 +73,11 @@
    "motor": "Claude",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-13T23:19:43Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49177641272"
+    "cuando": "2026-12-14T23:23:20Z",
+    "resultado": "sin-trabajo",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49417547791"
    },
-   "proxima": "2026-12-14T23:13:00Z",
+   "proxima": "2026-12-15T23:13:00Z",
    "notas": []
   },
   {
@@ -185,8 +185,12 @@
    "nombre": "Publicador",
    "rol": "Procesa tus OK de Telegram, publica y avisa ventas",
    "motor": "script",
-   "estado": "corriendo",
-   "ultima": null,
+   "estado": "ok",
+   "ultima": {
+    "cuando": "2026-12-14T23:10:13Z",
+    "resultado": "success",
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49416148339"
+   },
    "proxima": "2026-12-15T00:05:00Z",
    "notas": [
     "5 posteo(s) aprobados para las próximas 24 h",
@@ -196,13 +200,50 @@
  ],
  "actividad": [
   {
+   "nombre": "Gerente de marketing (diario)",
+   "workflow": "gerente.yml",
+   "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-14T23:33:52Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49420584140"
+  },
+  {
+   "nombre": "Evaluar piezas",
+   "workflow": "evaluar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-14T23:16:05Z",
+   "fin": "2026-12-14T23:23:20Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
+     "ok": true
+    },
+    {
+     "paso": "Huecos en la cola",
+     "ok": true
+    },
+    {
+     "paso": "Piezas a evaluar",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49417547791"
+  },
+  {
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-14T23:08:10Z",
-   "fin": null,
+   "fin": "2026-12-14T23:10:13Z",
    "ahora": null,
    "pasos": [
     {
@@ -556,101 +597,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49346829699"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-14T17:08:04Z",
-   "fin": "2026-12-14T17:10:45Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Mercado Libre",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49343752188"
-  },
-  {
-   "nombre": "Calendario web (despliegue)",
-   "workflow": "calendario-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-14T16:48:45Z",
-   "fin": "2026-12-14T16:49:55Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run npm ci --no-audit --no-fund",
-     "ok": true
-    },
-    {
-     "paso": "Run npm test",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Token del repo en el Worker",
-     "ok": true
-    },
-    {
-     "paso": "Probar en vivo (sin clave tiene que pedir clave)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49339618780"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-14T23:08:02Z",
+  "actualizado": "2026-12-14T23:16:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1250.5,
+  "encendido_horas": 1250.6,
   "carga": [
-   5.91,
-   4.75,
-   3.91
+   5.11,
+   4.8,
+   4.22
   ],
   "memoria_pct": 32,
-  "disco_pct": 54,
+  "disco_pct": 55,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "evaluar.yml",
+    "horario": "2026-12-14T23:13:00Z",
+    "despachado": "2026-12-14T23:16:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "publicar.yml",
     "horario": "2026-12-14T23:05:00Z",
@@ -746,13 +716,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-14T14:05:00Z",
     "despachado": "2026-12-14T14:08:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "programador.yml",
-    "horario": "2026-12-14T13:23:00Z",
-    "despachado": "2026-12-14T13:26:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
