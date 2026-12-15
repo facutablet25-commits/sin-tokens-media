@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T04:10:07Z",
+ "actualizado": "2026-12-15T04:41:38Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -199,10 +199,22 @@
    "nombre": "Publicar cola",
    "workflow": "publicar.yml",
    "estado": "corriendo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-15T04:40:20Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49464874629"
+  },
+  {
+   "nombre": "Publicar cola",
+   "workflow": "publicar.yml",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "GitHub",
    "inicio": "2026-12-15T04:08:03Z",
-   "fin": null,
+   "fin": "2026-12-15T04:10:12Z",
    "ahora": null,
    "pasos": [
     {
@@ -609,63 +621,18 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49397598543"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-14T21:08:04Z",
-   "fin": "2026-12-14T21:09:54Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Respuestas de Telegram",
-     "ok": true
-    },
-    {
-     "paso": "Run python -m sintokens.publicar",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Tiendanube",
-     "ok": true
-    },
-    {
-     "paso": "Ventas nuevas en Mercado Libre",
-     "ok": true
-    },
-    {
-     "paso": "Vigía (salud del sistema, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Cola de Antigravity (de a una tarea, sin tokens)",
-     "ok": true
-    },
-    {
-     "paso": "Fotos base nuevas a Telegram (solo 21 h)",
-     "ok": true
-    },
-    {
-     "paso": "Calendario web (estado/calendario.json)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49393139573"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-15T04:08:01Z",
+  "actualizado": "2026-12-15T04:38:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1255.5,
+  "encendido_horas": 1256.0,
   "carga": [
-   0.13,
    0.28,
-   0.35
+   0.31,
+   0.28
   ],
   "memoria_pct": 18,
   "disco_pct": 54,
