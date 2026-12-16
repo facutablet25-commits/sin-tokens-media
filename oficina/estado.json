@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T15:06:11Z",
+ "actualizado": "2026-12-16T16:06:12Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-16T16:05:00Z",
+   "proxima": "2026-12-16T17:05:00Z",
    "notas": []
   },
   {
@@ -187,14 +187,39 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-16T16:05:00Z",
+   "proxima": "2026-12-16T17:05:00Z",
    "notas": [
     "5 posteo(s) aprobados para las próximas 24 h",
-    "0 publicado(s) hoy"
+    "1 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
+  {
+   "nombre": "Vendedor proactivo en X",
+   "workflow": "vendedor.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-16T15:10:05Z",
+   "fin": "2026-12-16T15:12:01Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Buscar oportunidades en X",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49828973645"
+  },
   {
    "nombre": "Programador (tareas de código sin la PC)",
    "workflow": "programador.yml",
@@ -389,35 +414,30 @@
    "ahora": null,
    "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49779658269"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "fallo",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-16T10:08:03Z",
-   "fin": "2026-12-16T10:08:09Z",
-   "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49771442636"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-16T14:38:01Z",
+  "actualizado": "2026-12-16T15:46:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1290.0,
+  "encendido_horas": 1291.1,
   "carga": [
-   0.64,
-   0.7,
-   0.68
+   1.64,
+   1.09,
+   0.78
   ],
-  "memoria_pct": 20,
+  "memoria_pct": 19,
   "disco_pct": 51,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "vendedor.yml",
+    "horario": "2026-12-16T15:07:00Z",
+    "despachado": "2026-12-16T15:10:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "programador.yml",
     "horario": "2026-12-16T13:23:00Z",
@@ -513,13 +533,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-16T01:05:00Z",
     "despachado": "2026-12-16T01:08:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-16T00:05:00Z",
-    "despachado": "2026-12-16T00:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
