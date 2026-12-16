@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-16T22:06:16Z",
+ "actualizado": "2026-12-16T22:16:47Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -109,13 +109,9 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-15T22:18:28Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49661137814"
-   },
-   "proxima": "2026-12-16T22:13:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-17T22:13:00Z",
    "notas": []
   },
   {
@@ -195,6 +191,31 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Gerente de marketing (diario)",
+   "workflow": "gerente.yml",
+   "estado": "corriendo",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-16T22:16:04Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Métricas de X de los últimos 2 días",
+     "ok": true
+    },
+    {
+     "paso": "Tuits contra la mediana propia",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49918649261"
+  },
   {
    "nombre": "Lectura de redes (VPS)",
    "workflow": "redes.yml",
@@ -411,35 +432,30 @@
    "ahora": null,
    "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49789482104"
-  },
-  {
-   "nombre": "Publicar cola",
-   "workflow": "publicar.yml",
-   "estado": "fallo",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-16T11:08:02Z",
-   "fin": "2026-12-16T11:08:08Z",
-   "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49782352029"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-16T21:34:04Z",
+  "actualizado": "2026-12-16T22:16:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1296.9,
+  "encendido_horas": 1297.6,
   "carga": [
-   4.53,
-   4.17,
-   2.85
+   3.91,
+   3.91,
+   3.88
   ],
-  "memoria_pct": 30,
-  "disco_pct": 59,
+  "memoria_pct": 26,
+  "disco_pct": 60,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "gerente.yml",
+    "horario": "2026-12-16T22:13:00Z",
+    "despachado": "2026-12-16T22:16:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "redes.yml",
     "horario": "2026-12-16T21:27:00Z",
@@ -535,13 +551,6 @@
     "workflow": "publicar.yml",
     "horario": "2026-12-16T03:05:00Z",
     "despachado": "2026-12-16T03:08:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-16T02:05:00Z",
-    "despachado": "2026-12-16T02:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
