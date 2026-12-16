@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-16T23:06:13Z",
+ "actualizado": "2026-12-16T23:06:56Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -109,12 +109,8 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-15T22:18:28Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49661137814"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-17T22:13:00Z",
    "notas": []
   },
@@ -229,7 +225,20 @@
    "inicio": "2026-12-16T23:05:09Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Métricas de X de los últimos 2 días",
+     "ok": true
+    },
+    {
+     "paso": "Tuits contra la mediana propia",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49918649261"
   },
   {
@@ -439,19 +448,19 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-16T23:04:01Z",
+  "actualizado": "2026-12-16T23:06:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
   "encendido_horas": 1298.4,
   "carga": [
-   3.11,
-   3.8,
-   3.45
+   4.62,
+   4.21,
+   3.65
   ],
-  "memoria_pct": 29,
-  "disco_pct": 60,
-  "runner": "libre",
+  "memoria_pct": 21,
+  "disco_pct": 57,
+  "runner": "trabajando",
   "despachos": [
    {
     "workflow": "vendedor.yml",
