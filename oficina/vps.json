@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-16T23:04:01Z",
+ "actualizado": "2026-12-16T23:06:01Z",
  "reloj": "activo",
  "cada_min": 2,
  "host": "srv2052135",
  "encendido_horas": 1298.4,
  "carga": [
-  3.11,
-  3.8,
-  3.45
+  4.62,
+  4.21,
+  3.65
  ],
- "memoria_pct": 29,
- "disco_pct": 60,
- "runner": "libre",
+ "memoria_pct": 21,
+ "disco_pct": 57,
+ "runner": "trabajando",
  "despachos": [
   {
    "workflow": "vendedor.yml",
