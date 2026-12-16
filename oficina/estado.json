@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-16T13:06:32Z",
+ "actualizado": "2026-12-16T13:07:45Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -119,12 +119,8 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-15T12:24:22Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49538510805"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-17T12:17:00Z",
    "notas": []
   },
@@ -200,7 +196,20 @@
    "inicio": "2026-12-16T13:05:26Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes del día",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49795117043"
   },
   {
@@ -358,19 +367,19 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-16T13:04:01Z",
+  "actualizado": "2026-12-16T13:06:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
   "encendido_horas": 1288.4,
   "carga": [
-   1.22,
-   1.28,
-   1.01
+   1.68,
+   1.35,
+   1.07
   ],
-  "memoria_pct": 20,
-  "disco_pct": 51,
-  "runner": "libre",
+  "memoria_pct": 22,
+  "disco_pct": 49,
+  "runner": "trabajando",
   "despachos": [
    {
     "workflow": "diario.yml",
