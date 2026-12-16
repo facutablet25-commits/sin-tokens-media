@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:26:26Z",
+ "actualizado": "2026-12-16T13:06:32Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-16T13:05:00Z",
+   "proxima": "2026-12-16T14:05:00Z",
    "notas": []
   },
   {
@@ -121,9 +121,9 @@
    "motor": "Gemini API",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-16T12:25:54Z",
+    "cuando": "2026-12-15T12:24:22Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49795117043"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49538510805"
    },
    "proxima": "2026-12-17T12:17:00Z",
    "notas": []
@@ -183,7 +183,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-16T13:05:00Z",
+   "proxima": "2026-12-16T14:05:00Z",
    "notas": [
     "4 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -197,31 +197,10 @@
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "VPS",
-   "inicio": "2026-12-16T12:20:10Z",
+   "inicio": "2026-12-16T13:05:26Z",
    "fin": null,
    "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Fuentes del día",
-     "ok": true
-    },
-    {
-     "paso": "Noticias (Gemini)",
-     "ok": true
-    },
-    {
-     "paso": "Noticias (Claude, si Gemini no está o falló)",
-     "ok": false
-    }
-   ],
+   "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49795117043"
   },
   {
@@ -379,19 +358,19 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-16T12:22:01Z",
+  "actualizado": "2026-12-16T13:04:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1287.7,
+  "encendido_horas": 1288.4,
   "carga": [
-   0.71,
-   0.85,
-   0.92
+   1.22,
+   1.28,
+   1.01
   ],
-  "memoria_pct": 21,
-  "disco_pct": 52,
-  "runner": "trabajando",
+  "memoria_pct": 20,
+  "disco_pct": 51,
+  "runner": "libre",
   "despachos": [
    {
     "workflow": "diario.yml",
