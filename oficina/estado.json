@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T14:06:28Z",
+ "actualizado": "2026-12-17T15:06:11Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-17T15:05:00Z",
+   "proxima": "2026-12-17T16:05:00Z",
    "notas": []
   },
   {
@@ -165,12 +165,8 @@
    "nombre": "Programador",
    "rol": "Respaldo de Antigravity: hace una tarea de código si lleva 24 h sin hacerse",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-15T13:27:57Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49550719933"
-   },
+   "estado": "sin-datos",
+   "ultima": null,
    "proxima": "2026-12-18T13:23:00Z",
    "notas": [
     "En espera: es el respaldo de Antigravity. Toma una tarea solo si lleva 24 h sin hacerse y no es de las que hace únicamente Antigravity"
@@ -187,7 +183,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-17T15:05:00Z",
+   "proxima": "2026-12-17T16:05:00Z",
    "notas": [
     "6 posteo(s) aprobados para las próximas 24 h",
     "1 publicado(s) hoy"
@@ -195,6 +191,18 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Programador (tareas de código sin la PC)",
+   "workflow": "programador.yml",
+   "estado": "fallo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-17T14:14:09Z",
+   "fin": "2026-12-17T14:14:18Z",
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50072992710"
+  },
   {
    "nombre": "Programador (tareas de código sin la PC)",
    "workflow": "programador.yml",
@@ -462,51 +470,18 @@
    "ahora": null,
    "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49807415701"
-  },
-  {
-   "nombre": "Noticias y chistes (diario)",
-   "workflow": "diario.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-16T13:05:26Z",
-   "fin": "2026-12-16T13:09:07Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Fuentes del día",
-     "ok": true
-    },
-    {
-     "paso": "Noticias (Gemini)",
-     "ok": true
-    },
-    {
-     "paso": "Validar el tuit automático",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49795117043"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-17T13:58:01Z",
+  "actualizado": "2026-12-17T15:00:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1313.3,
+  "encendido_horas": 1314.3,
   "carga": [
-   0.54,
-   0.52,
-   0.56
+   0.77,
+   0.55,
+   0.53
   ],
   "memoria_pct": 20,
   "disco_pct": 41,
