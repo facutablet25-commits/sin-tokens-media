@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:06:07Z",
+ "actualizado": "2026-12-17T03:06:04Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-17T03:05:00Z",
+   "proxima": "2026-12-17T04:05:00Z",
    "notas": []
   },
   {
@@ -187,10 +187,10 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-17T03:05:00Z",
+   "proxima": "2026-12-17T04:05:00Z",
    "notas": [
     "5 posteo(s) aprobados para las próximas 24 h",
-    "5 publicado(s) hoy"
+    "0 publicado(s) hoy"
    ]
   }
  ],
@@ -498,17 +498,17 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-17T01:54:01Z",
+  "actualizado": "2026-12-17T02:54:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1301.2,
+  "encendido_horas": 1302.2,
   "carga": [
+   0.15,
    0.22,
-   0.3,
-   0.37
+   0.28
   ],
-  "memoria_pct": 20,
+  "memoria_pct": 21,
   "disco_pct": 41,
   "runner": "libre",
   "despachos": [
