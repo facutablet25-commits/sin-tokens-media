@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-18T13:00:08Z",
+ "actualizado": "2026-12-18T13:02:01Z",
  "reloj": "activo",
  "cada_min": 2,
  "host": "srv2052135",
- "encendido_horas": 1336.3,
+ "encendido_horas": 1336.4,
  "carga": [
-  3.72,
-  1.18,
-  0.77
+  1.89,
+  1.53,
+  0.96
  ],
- "memoria_pct": 27,
- "disco_pct": 39,
- "runner": "trabajando",
+ "memoria_pct": 26,
+ "disco_pct": 41,
+ "runner": "libre",
  "despachos": [
   {
    "workflow": "diario.yml",
