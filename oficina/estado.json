@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:17:18Z",
+ "actualizado": "2026-12-18T23:06:19Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-18T23:05:00Z",
+   "proxima": "2026-12-19T00:05:00Z",
    "notas": []
   },
   {
@@ -111,9 +111,9 @@
    "motor": "Claude Haiku (domingo: Claude)",
    "estado": "fallo",
    "ultima": {
-    "cuando": "2026-12-18T22:16:47Z",
+    "cuando": "2026-12-17T23:06:58Z",
     "resultado": "failure",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50170880704"
    },
    "proxima": "2026-12-19T22:13:00Z",
    "notas": []
@@ -183,45 +183,49 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-18T23:05:00Z",
+   "proxima": "2026-12-19T00:05:00Z",
    "notas": [
-    "6 posteo(s) aprobados para las próximas 24 h",
+    "7 posteo(s) aprobados para las próximas 24 h",
     "4 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
   {
+   "nombre": "Vendedor proactivo en X",
+   "workflow": "vendedor.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-18T22:40:04Z",
+   "fin": "2026-12-18T22:42:03Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Buscar oportunidades en X",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50403527579"
+  },
+  {
    "nombre": "Gerente de marketing (diario)",
    "workflow": "gerente.yml",
    "estado": "corriendo",
    "quien": "reloj del VPS",
    "donde": "VPS",
-   "inicio": "2026-12-18T22:16:04Z",
+   "inicio": "2026-12-18T23:05:12Z",
    "fin": null,
    "ahora": null,
-   "pasos": [
-    {
-     "paso": "Métricas de X de los últimos 2 días",
-     "ok": true
-    },
-    {
-     "paso": "Tuits contra la mediana propia",
-     "ok": true
-    },
-    {
-     "paso": "Meta de seguidores (ritmo contra 100 por red)",
-     "ok": true
-    },
-    {
-     "paso": "Gerente (diario)",
-     "ok": false
-    },
-    {
-     "paso": "Gerente - avisar si falló",
-     "ok": true
-    }
-   ],
+   "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
   },
   {
@@ -475,48 +479,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50162193598"
-  },
-  {
-   "nombre": "Vendedor proactivo en X",
-   "workflow": "vendedor.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-17T15:10:05Z",
-   "fin": "2026-12-17T15:12:11Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Buscar oportunidades en X",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50084735321"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-18T22:16:02Z",
+  "actualizado": "2026-12-18T23:04:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1345.6,
+  "encendido_horas": 1346.4,
   "carga": [
-   0.97,
-   1.05,
-   1.08
+   3.47,
+   3.42,
+   2.17
   ],
-  "memoria_pct": 21,
-  "disco_pct": 50,
-  "runner": "libre",
+  "memoria_pct": 29,
+  "disco_pct": 52,
+  "runner": "trabajando",
   "despachos": [
+   {
+    "workflow": "vendedor.yml",
+    "horario": "2026-12-18T22:37:00Z",
+    "despachado": "2026-12-18T22:40:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "gerente.yml",
     "horario": "2026-12-18T22:13:00Z",
@@ -612,13 +598,6 @@
     "workflow": "evaluar.yml",
     "horario": "2026-12-16T23:13:00Z",
     "despachado": "2026-12-16T23:16:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "vendedor.yml",
-    "horario": "2026-12-16T22:37:00Z",
-    "despachado": "2026-12-16T22:40:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
