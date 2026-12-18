@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-18T23:06:19Z",
+ "actualizado": "2026-12-18T23:07:09Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -109,12 +109,8 @@
    "nombre": "Gerente de marketing",
    "rol": "Define la estrategia, mide cada día y ajusta (a fondo los domingos)",
    "motor": "Claude Haiku (domingo: Claude)",
-   "estado": "fallo",
-   "ultima": {
-    "cuando": "2026-12-17T23:06:58Z",
-    "resultado": "failure",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50170880704"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-19T22:13:00Z",
    "notas": []
   },
@@ -225,7 +221,20 @@
    "inicio": "2026-12-18T23:05:12Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Métricas de X de los últimos 2 días",
+     "ok": true
+    },
+    {
+     "paso": "Tuits contra la mediana propia",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
   },
   {
