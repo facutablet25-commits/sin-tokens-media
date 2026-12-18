@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T04:17:45Z",
+ "actualizado": "2026-12-18T05:06:06Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-18T05:05:00Z",
+   "proxima": "2026-12-18T06:05:00Z",
    "notas": []
   },
   {
@@ -183,7 +183,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-18T05:05:00Z",
+   "proxima": "2026-12-18T06:05:00Z",
    "notas": [
     "4 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -194,11 +194,11 @@
   {
    "nombre": "Contenido semanal",
    "workflow": "contenido.yml",
-   "estado": "corriendo",
+   "estado": "fallo",
    "quien": "reloj del VPS",
    "donde": "VPS",
    "inicio": "2026-12-18T04:05:09Z",
-   "fin": null,
+   "fin": "2026-12-18T04:17:54Z",
    "ahora": null,
    "pasos": [
     {
@@ -511,19 +511,19 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-18T04:06:02Z",
+  "actualizado": "2026-12-18T04:48:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1327.4,
+  "encendido_horas": 1328.1,
   "carga": [
-   0.85,
-   0.52,
-   0.45
+   0.64,
+   0.48,
+   0.4
   ],
-  "memoria_pct": 30,
-  "disco_pct": 38,
-  "runner": "trabajando",
+  "memoria_pct": 27,
+  "disco_pct": 40,
+  "runner": "libre",
   "despachos": [
    {
     "workflow": "contenido.yml",
