@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-18T12:06:09Z",
+ "actualizado": "2026-12-18T12:22:45Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -123,13 +123,9 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-17T12:23:15Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50051367174"
-   },
-   "proxima": "2026-12-18T12:17:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-19T12:17:00Z",
    "notas": []
   },
   {
@@ -191,6 +187,31 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
+   "estado": "corriendo",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-18T12:20:03Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes del día",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50293970446"
+  },
   {
    "nombre": "Contenido semanal",
    "workflow": "contenido.yml",
@@ -483,48 +504,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49929686459"
-  },
-  {
-   "nombre": "Vendedor proactivo en X",
-   "workflow": "vendedor.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-16T22:40:10Z",
-   "fin": "2026-12-16T22:41:53Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Buscar oportunidades en X",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49923214135"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-18T11:54:02Z",
+  "actualizado": "2026-12-18T12:22:04Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1335.2,
+  "encendido_horas": 1335.7,
   "carga": [
-   1.04,
-   0.61,
-   0.5
+   2.89,
+   1.34,
+   0.79
   ],
-  "memoria_pct": 28,
+  "memoria_pct": 27,
   "disco_pct": 41,
-  "runner": "libre",
+  "runner": "trabajando",
   "despachos": [
+   {
+    "workflow": "diario.yml",
+    "horario": "2026-12-18T12:17:00Z",
+    "despachado": "2026-12-18T12:20:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "contenido.yml",
     "horario": "2026-12-18T03:07:00Z",
@@ -620,13 +623,6 @@
     "workflow": "programador.yml",
     "horario": "2026-12-16T13:23:00Z",
     "despachado": "2026-12-16T13:26:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "diario.yml",
-    "horario": "2026-12-16T12:17:00Z",
-    "despachado": "2026-12-16T12:20:02Z",
     "por": "reloj del VPS",
     "ok": true
    }
