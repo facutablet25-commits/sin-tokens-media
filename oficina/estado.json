@@ -1,25 +1,21 @@
 {
- "actualizado": "2026-12-18T03:06:04Z",
+ "actualizado": "2026-12-18T03:12:24Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-12T15:43:42Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
-   },
-   "proxima": "2026-12-18T03:07:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-25T03:07:00Z",
    "notas": []
   },
   {
@@ -33,7 +29,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
    },
-   "proxima": "2026-12-18T03:07:00Z",
+   "proxima": "2026-12-25T03:07:00Z",
    "notas": []
   },
   {
@@ -47,7 +43,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
    },
-   "proxima": "2026-12-18T03:07:00Z",
+   "proxima": "2026-12-25T03:07:00Z",
    "notas": [
     "2 foto(s)/video(s) esperando tu OK en Telegram"
    ]
@@ -63,7 +59,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
    },
-   "proxima": "2026-12-18T03:07:00Z",
+   "proxima": "2026-12-25T03:07:00Z",
    "notas": []
   },
   {
@@ -191,6 +187,31 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Contenido semanal",
+   "workflow": "contenido.yml",
+   "estado": "corriendo",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-18T03:10:04Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run bash .github/scripts/ffmpeg.sh",
+     "ok": true
+    },
+    {
+     "paso": "Semana a armar",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50215031470"
+  },
   {
    "nombre": "Evaluar piezas",
    "workflow": "evaluar.yml",
@@ -463,56 +484,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49923214135"
-  },
-  {
-   "nombre": "Gerente de marketing (diario)",
-   "workflow": "gerente.yml",
-   "estado": "fallo",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-16T23:05:09Z",
-   "fin": "2026-12-16T23:07:40Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Métricas de X de los últimos 2 días",
-     "ok": true
-    },
-    {
-     "paso": "Tuits contra la mediana propia",
-     "ok": true
-    },
-    {
-     "paso": "Meta de seguidores (ritmo contra 100 por red)",
-     "ok": true
-    },
-    {
-     "paso": "Gerente (diario)",
-     "ok": false
-    },
-    {
-     "paso": "Gerente - avisar si falló",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49918649261"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-18T02:44:01Z",
+  "actualizado": "2026-12-18T03:10:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1326.1,
+  "encendido_horas": 1326.5,
   "carga": [
-   0.2,
-   0.37,
-   0.33
+   0.18,
+   0.28,
+   0.3
   ],
-  "memoria_pct": 27,
+  "memoria_pct": 28,
   "disco_pct": 42,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "contenido.yml",
+    "horario": "2026-12-18T03:07:00Z",
+    "despachado": "2026-12-18T03:10:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "evaluar.yml",
     "horario": "2026-12-17T23:13:00Z",
@@ -608,13 +603,6 @@
     "workflow": "diario.yml",
     "horario": "2026-12-16T12:17:00Z",
     "despachado": "2026-12-16T12:20:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "publicar.yml",
-    "horario": "2026-12-16T12:05:00Z",
-    "despachado": "2026-12-16T12:08:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
