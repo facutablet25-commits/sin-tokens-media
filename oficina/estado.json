@@ -1,24 +1,20 @@
 {
- "actualizado": "2026-12-18T04:06:06Z",
+ "actualizado": "2026-12-18T04:07:07Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
    "nombre": "Research",
    "rol": "Busca noticias, chistes y tendencias de la semana",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-12T15:43:42Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
-   },
+   "estado": "corriendo",
+   "ultima": null,
    "proxima": "2026-12-25T03:07:00Z",
    "notas": []
   },
@@ -200,7 +196,20 @@
    "inicio": "2026-12-18T04:05:09Z",
    "fin": null,
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Run bash .github/scripts/ffmpeg.sh",
+     "ok": true
+    },
+    {
+     "paso": "Semana a armar",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes (blogs por RSS, cuentas de X y chistes de X)",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50215031470"
   },
   {
@@ -478,19 +487,19 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-18T03:52:01Z",
+  "actualizado": "2026-12-18T04:06:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1327.2,
+  "encendido_horas": 1327.4,
   "carga": [
-   0.66,
+   0.85,
    0.52,
-   0.47
+   0.45
   ],
-  "memoria_pct": 27,
-  "disco_pct": 42,
-  "runner": "libre",
+  "memoria_pct": 30,
+  "disco_pct": 38,
+  "runner": "trabajando",
   "despachos": [
    {
     "workflow": "contenido.yml",
