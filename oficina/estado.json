@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:06:08Z",
+ "actualizado": "2026-12-19T22:06:38Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-19T22:05:00Z",
+   "proxima": "2026-12-19T23:05:00Z",
    "notas": []
   },
   {
@@ -111,7 +111,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
    },
-   "proxima": "2026-12-19T22:00:00Z",
+   "proxima": "2026-12-20T22:00:00Z",
    "notas": []
   },
   {
@@ -149,11 +149,11 @@
    "motor": "script en el VPS",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-18T21:32:45Z",
+    "cuando": "2026-12-19T21:31:09Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50392346154"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50542102291"
    },
-   "proxima": "2026-12-19T21:27:00Z",
+   "proxima": "2026-12-20T21:27:00Z",
    "notas": []
   },
   {
@@ -179,14 +179,35 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-19T22:05:00Z",
+   "proxima": "2026-12-19T23:05:00Z",
    "notas": [
-    "5 posteo(s) aprobados para las próximas 24 h",
-    "4 publicado(s) hoy"
+    "4 posteo(s) aprobados para las próximas 24 h",
+    "6 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
+  {
+   "nombre": "Lectura de redes (VPS)",
+   "workflow": "redes.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-19T21:30:03Z",
+   "fin": "2026-12-19T21:31:16Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Leer IG y TikTok",
+     "ok": true
+    },
+    {
+     "paso": "Visitas al link de la bio",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50542102291"
+  },
   {
    "nombre": "Agente diseñador (web)",
    "workflow": "agente-web.yml",
@@ -458,48 +479,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50392346154"
-  },
-  {
-   "nombre": "Vendedor proactivo en X",
-   "workflow": "vendedor.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-18T15:10:04Z",
-   "fin": "2026-12-18T15:12:17Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Buscar oportunidades en X",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50323313205"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-19T20:36:01Z",
+  "actualizado": "2026-12-19T22:02:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1367.9,
+  "encendido_horas": 1369.4,
   "carga": [
-   4.3,
-   2.49,
-   1.41
+   2.34,
+   3.63,
+   3.82
   ],
-  "memoria_pct": 30,
-  "disco_pct": 64,
+  "memoria_pct": 16,
+  "disco_pct": 63,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "redes.yml",
+    "horario": "2026-12-19T21:27:00Z",
+    "despachado": "2026-12-19T21:30:02Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "vendedor.yml",
     "horario": "2026-12-19T15:07:00Z",
@@ -595,13 +598,6 @@
     "workflow": "gerente.yml",
     "horario": "2026-12-17T22:13:00Z",
     "despachado": "2026-12-17T22:16:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "redes.yml",
-    "horario": "2026-12-17T21:27:00Z",
-    "despachado": "2026-12-17T21:30:02Z",
     "por": "reloj del VPS",
     "ok": true
    }
