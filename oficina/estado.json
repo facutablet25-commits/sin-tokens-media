@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:07:42Z",
+ "actualizado": "2026-12-19T00:06:09Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -71,13 +71,9 @@
    "nombre": "Evaluador",
    "rol": "Evalúa cada pieza antes de que te llegue y manda a rehacer lo flojo",
    "motor": "Claude",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-16T23:17:43Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49929686459"
-   },
-   "proxima": "2026-12-18T23:13:00Z",
+   "estado": "sin-datos",
+   "ultima": null,
+   "proxima": "2026-12-19T23:13:00Z",
    "notas": []
   },
   {
@@ -101,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-19T00:05:00Z",
+   "proxima": "2026-12-19T01:05:00Z",
    "notas": []
   },
   {
@@ -183,7 +179,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-19T00:05:00Z",
+   "proxima": "2026-12-19T01:05:00Z",
    "notas": [
     "7 posteo(s) aprobados para las próximas 24 h",
     "4 publicado(s) hoy"
@@ -191,6 +187,31 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Evaluar piezas",
+   "workflow": "evaluar.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-18T23:16:05Z",
+   "fin": "2026-12-18T23:17:43Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run bash .github/scripts/ffmpeg.sh",
+     "ok": true
+    },
+    {
+     "paso": "Huecos en la cola",
+     "ok": true
+    },
+    {
+     "paso": "Piezas a evaluar",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50408794458"
+  },
   {
    "nombre": "Vendedor proactivo en X",
    "workflow": "vendedor.yml",
@@ -219,11 +240,11 @@
   {
    "nombre": "Gerente de marketing (diario)",
    "workflow": "gerente.yml",
-   "estado": "corriendo",
+   "estado": "fallo",
    "quien": "reloj del VPS",
    "donde": "VPS",
    "inicio": "2026-12-18T23:05:12Z",
-   "fin": null,
+   "fin": "2026-12-18T23:07:48Z",
    "ahora": null,
    "pasos": [
     {
@@ -479,44 +500,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50170880704"
-  },
-  {
-   "nombre": "Lectura de redes (VPS)",
-   "workflow": "redes.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-17T21:30:04Z",
-   "fin": "2026-12-17T21:32:53Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Leer IG y TikTok",
-     "ok": true
-    },
-    {
-     "paso": "Visitas al link de la bio",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50162193598"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-18T23:04:01Z",
+  "actualizado": "2026-12-18T23:38:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1346.4,
+  "encendido_horas": 1347.0,
   "carga": [
-   3.47,
-   3.42,
-   2.17
+   0.88,
+   1.61,
+   2.43
   ],
-  "memoria_pct": 29,
+  "memoria_pct": 20,
   "disco_pct": 52,
-  "runner": "trabajando",
+  "runner": "libre",
   "despachos": [
+   {
+    "workflow": "evaluar.yml",
+    "horario": "2026-12-18T23:13:00Z",
+    "despachado": "2026-12-18T23:16:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "vendedor.yml",
     "horario": "2026-12-18T22:37:00Z",
@@ -612,13 +619,6 @@
     "workflow": "diario.yml",
     "horario": "2026-12-17T12:17:00Z",
     "despachado": "2026-12-17T12:20:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "evaluar.yml",
-    "horario": "2026-12-16T23:13:00Z",
-    "despachado": "2026-12-16T23:16:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
