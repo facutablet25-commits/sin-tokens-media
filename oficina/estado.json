@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:06:08Z",
+ "actualizado": "2026-12-19T21:06:08Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -19,7 +19,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50215031470"
    },
-   "proxima": "2026-12-25T03:07:00Z",
+   "proxima": "2026-12-25T03:00:00Z",
    "notas": []
   },
   {
@@ -33,7 +33,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
    },
-   "proxima": "2026-12-25T03:07:00Z",
+   "proxima": "2026-12-25T03:00:00Z",
    "notas": []
   },
   {
@@ -47,7 +47,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
    },
-   "proxima": "2026-12-25T03:07:00Z",
+   "proxima": "2026-12-25T03:00:00Z",
    "notas": [
     "2 foto(s)/video(s) esperando tu OK en Telegram"
    ]
@@ -63,7 +63,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/48991424511"
    },
-   "proxima": "2026-12-25T03:07:00Z",
+   "proxima": "2026-12-25T03:00:00Z",
    "notas": []
   },
   {
@@ -73,7 +73,7 @@
    "motor": "Claude",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-19T23:13:00Z",
+   "proxima": "2026-12-19T23:00:00Z",
    "notas": []
   },
   {
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-19T21:05:00Z",
+   "proxima": "2026-12-19T22:05:00Z",
    "notas": []
   },
   {
@@ -111,7 +111,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
    },
-   "proxima": "2026-12-19T22:13:00Z",
+   "proxima": "2026-12-19T22:00:00Z",
    "notas": []
   },
   {
@@ -179,9 +179,9 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-19T21:05:00Z",
+   "proxima": "2026-12-19T22:05:00Z",
    "notas": [
-    "6 posteo(s) aprobados para las próximas 24 h",
+    "5 posteo(s) aprobados para las próximas 24 h",
     "4 publicado(s) hoy"
    ]
   }
@@ -486,18 +486,18 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-19T20:04:02Z",
+  "actualizado": "2026-12-19T20:36:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1367.4,
+  "encendido_horas": 1367.9,
   "carga": [
-   1.38,
-   1.86,
-   1.67
+   4.3,
+   2.49,
+   1.41
   ],
-  "memoria_pct": 18,
-  "disco_pct": 63,
+  "memoria_pct": 30,
+  "disco_pct": 64,
   "runner": "libre",
   "despachos": [
    {
