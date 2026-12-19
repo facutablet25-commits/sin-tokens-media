@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-19T05:08:02Z",
+ "actualizado": "2026-12-19T05:38:02Z",
  "reloj": "activo",
  "cada_min": 2,
  "host": "srv2052135",
- "encendido_horas": 1352.5,
+ "encendido_horas": 1353.0,
  "carga": [
-  0.18,
-  0.21,
-  0.18
+  0.12,
+  0.23,
+  0.25
  ],
- "memoria_pct": 20,
+ "memoria_pct": 19,
  "disco_pct": 41,
  "runner": "libre",
  "despachos": [
