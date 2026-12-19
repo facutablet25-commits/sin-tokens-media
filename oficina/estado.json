@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:06:04Z",
+ "actualizado": "2026-12-19T14:06:22Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-19T14:05:00Z",
+   "proxima": "2026-12-19T15:05:00Z",
    "notas": []
   },
   {
@@ -163,7 +163,7 @@
    "motor": "Claude",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-19T13:23:00Z",
+   "proxima": "2026-12-20T13:23:00Z",
    "notas": [
     "En espera: es el respaldo de Antigravity. Toma una tarea solo si lleva 24 h sin hacerse y no es de las que hace únicamente Antigravity"
    ]
@@ -179,14 +179,38 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-19T14:05:00Z",
+   "proxima": "2026-12-19T15:05:00Z",
    "notas": [
     "7 posteo(s) aprobados para las próximas 24 h",
-    "0 publicado(s) hoy"
+    "1 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
+  {
+   "nombre": "Programador (tareas de código sin la PC)",
+   "workflow": "programador.yml",
+   "estado": "fallo",
+   "quien": "cron de GitHub",
+   "donde": "GitHub",
+   "inicio": "2026-12-19T13:55:19Z",
+   "fin": "2026-12-19T13:55:28Z",
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50495676042"
+  },
+  {
+   "nombre": "Programador (tareas de código sin la PC)",
+   "workflow": "programador.yml",
+   "estado": "fallo",
+   "quien": "reloj del VPS",
+   "donde": "GitHub",
+   "inicio": "2026-12-19T13:26:03Z",
+   "fin": "2026-12-19T13:26:14Z",
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50492906413"
+  },
   {
    "nombre": "Noticias y chistes (diario)",
    "workflow": "diario.yml",
@@ -450,73 +474,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50215031470"
-  },
-  {
-   "nombre": "Evaluar piezas",
-   "workflow": "evaluar.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-17T23:16:04Z",
-   "fin": "2026-12-17T23:17:37Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run bash .github/scripts/ffmpeg.sh",
-     "ok": true
-    },
-    {
-     "paso": "Huecos en la cola",
-     "ok": true
-    },
-    {
-     "paso": "Piezas a evaluar",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50181317881"
-  },
-  {
-   "nombre": "Vendedor proactivo en X",
-   "workflow": "vendedor.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-17T22:40:05Z",
-   "fin": "2026-12-17T22:41:52Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Buscar oportunidades en X",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50175170945"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-19T12:56:01Z",
+  "actualizado": "2026-12-19T13:56:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1360.3,
+  "encendido_horas": 1361.3,
   "carga": [
-   0.3,
-   0.44,
-   0.35
+   0.36,
+   0.4,
+   0.37
   ],
   "memoria_pct": 22,
   "disco_pct": 41,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "programador.yml",
+    "horario": "2026-12-19T13:23:00Z",
+    "despachado": "2026-12-19T13:26:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "diario.yml",
     "horario": "2026-12-19T12:17:00Z",
@@ -612,13 +593,6 @@
     "workflow": "vendedor.yml",
     "horario": "2026-12-17T15:07:00Z",
     "despachado": "2026-12-17T15:10:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "programador.yml",
-    "horario": "2026-12-17T13:23:00Z",
-    "despachado": "2026-12-17T13:26:02Z",
     "por": "reloj del VPS",
     "ok": true
    }
