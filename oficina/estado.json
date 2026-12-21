@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:06:31Z",
+ "actualizado": "2026-12-21T15:06:16Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-21T15:05:00Z",
+   "proxima": "2026-12-21T16:05:00Z",
    "notas": []
   },
   {
@@ -179,7 +179,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-21T15:05:00Z",
+   "proxima": "2026-12-21T16:05:00Z",
    "notas": [
     "7 posteo(s) aprobados para las próximas 24 h",
     "1 publicado(s) hoy"
@@ -187,6 +187,72 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Calendario web (despliegue)",
+   "workflow": "calendario-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "VPS",
+   "inicio": "2026-12-21T14:23:24Z",
+   "fin": "2026-12-21T14:23:59Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run npm ci --no-audit --no-fund",
+     "ok": true
+    },
+    {
+     "paso": "Run npm test",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Token del repo en el Worker",
+     "ok": true
+    },
+    {
+     "paso": "Probar en vivo (sin clave tiene que pedir clave)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50821416298"
+  },
+  {
+   "nombre": "Calendario web (despliegue)",
+   "workflow": "calendario-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "VPS",
+   "inicio": "2026-12-21T14:08:32Z",
+   "fin": "2026-12-21T14:10:57Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run npm ci --no-audit --no-fund",
+     "ok": true
+    },
+    {
+     "paso": "Run npm test",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Token del repo en el Worker",
+     "ok": true
+    },
+    {
+     "paso": "Probar en vivo (sin clave tiene que pedir clave)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50818507598"
+  },
   {
    "nombre": "Noticias y chistes (diario)",
    "workflow": "diario.yml",
@@ -454,66 +520,21 @@
    "ahora": null,
    "pasos": [],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50495676042"
-  },
-  {
-   "nombre": "Programador (tareas de código sin la PC)",
-   "workflow": "programador.yml",
-   "estado": "fallo",
-   "quien": "reloj del VPS",
-   "donde": "GitHub",
-   "inicio": "2026-12-19T13:26:03Z",
-   "fin": "2026-12-19T13:26:14Z",
-   "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50492906413"
-  },
-  {
-   "nombre": "Noticias y chistes (diario)",
-   "workflow": "diario.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-19T12:20:02Z",
-   "fin": "2026-12-19T12:23:56Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Fuentes del día",
-     "ok": true
-    },
-    {
-     "paso": "Noticias (Gemini)",
-     "ok": true
-    },
-    {
-     "paso": "Validar el tuit automático",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50486587108"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-21T13:42:01Z",
+  "actualizado": "2026-12-21T14:42:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1409.0,
+  "encendido_horas": 1410.0,
   "carga": [
-   4.06,
-   3.78,
-   2.86
+   3.0,
+   3.82,
+   3.63
   ],
-  "memoria_pct": 31,
-  "disco_pct": 58,
+  "memoria_pct": 30,
+  "disco_pct": 62,
   "runner": "libre",
   "despachos": [
    {
