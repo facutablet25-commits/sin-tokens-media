@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:06:11Z",
+ "actualizado": "2026-12-23T22:07:08Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-23T22:05:00Z",
+   "proxima": "2026-12-23T23:05:00Z",
    "notas": []
   },
   {
@@ -111,7 +111,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
    },
-   "proxima": "2026-12-23T22:00:00Z",
+   "proxima": "2026-12-24T22:00:00Z",
    "notas": []
   },
   {
@@ -149,11 +149,11 @@
    "motor": "script en el VPS",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-22T21:32:05Z",
+    "cuando": "2026-12-23T21:33:06Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51174806607"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51442572104"
    },
-   "proxima": "2026-12-23T21:27:00Z",
+   "proxima": "2026-12-24T21:27:00Z",
    "notas": []
   },
   {
@@ -179,14 +179,35 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-23T22:05:00Z",
+   "proxima": "2026-12-23T23:05:00Z",
    "notas": [
-    "5 posteo(s) aprobados para las próximas 24 h",
-    "7 publicado(s) hoy"
+    "3 posteo(s) aprobados para las próximas 24 h",
+    "9 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
+  {
+   "nombre": "Lectura de redes (VPS)",
+   "workflow": "redes.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-23T21:30:05Z",
+   "fin": "2026-12-23T21:33:14Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Leer IG y TikTok",
+     "ok": true
+    },
+    {
+     "paso": "Visitas al link de la bio",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51442572104"
+  },
   {
    "nombre": "Noticias y chistes (diario)",
    "workflow": "diario.yml",
@@ -505,68 +526,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50542102291"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "VPS",
-   "inicio": "2026-12-19T19:59:52Z",
-   "fin": "2026-12-19T20:02:33Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Secrets presentes (sin mostrar valores)",
-     "ok": true
-    },
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50533000723"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-23T21:04:01Z",
+  "actualizado": "2026-12-23T22:04:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1464.4,
+  "encendido_horas": 1465.4,
   "carga": [
-   0.33,
-   0.41,
-   0.52
+   2.1,
+   0.93,
+   1.04
   ],
-  "memoria_pct": 19,
-  "disco_pct": 70,
+  "memoria_pct": 44,
+  "disco_pct": 74,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "redes.yml",
+    "horario": "2026-12-23T21:27:00Z",
+    "despachado": "2026-12-23T21:30:02Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "diario.yml",
     "horario": "2026-12-23T12:17:00Z",
@@ -662,13 +645,6 @@
     "workflow": "vendedor.yml",
     "horario": "2026-12-18T22:37:00Z",
     "despachado": "2026-12-18T22:40:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "gerente.yml",
-    "horario": "2026-12-18T22:13:00Z",
-    "despachado": "2026-12-18T22:16:02Z",
     "por": "reloj del VPS",
     "ok": true
    }
