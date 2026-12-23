@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-23T12:06:12Z",
+ "actualizado": "2026-12-23T12:20:56Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -119,13 +119,9 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-22T12:21:57Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51055831742"
-   },
-   "proxima": "2026-12-23T12:17:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-24T12:17:00Z",
    "notas": []
   },
   {
@@ -187,6 +183,31 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
+   "estado": "corriendo",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-23T12:20:03Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes del día",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51330665611"
+  },
   {
    "nombre": "Lectura de redes (VPS)",
    "workflow": "redes.yml",
@@ -517,35 +538,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50533000723"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "fallo",
-   "quien": "cambio en el repo",
-   "donde": "GitHub",
-   "inicio": "2026-12-19T19:57:43Z",
-   "fin": "2026-12-19T19:57:53Z",
-   "ahora": null,
-   "pasos": [],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50532801572"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-23T11:44:02Z",
+  "actualizado": "2026-12-23T12:20:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1455.1,
+  "encendido_horas": 1455.7,
   "carga": [
-   0.47,
-   0.57,
-   0.55
+   0.83,
+   0.75,
+   0.72
   ],
-  "memoria_pct": 19,
+  "memoria_pct": 21,
   "disco_pct": 63,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "diario.yml",
+    "horario": "2026-12-23T12:17:00Z",
+    "despachado": "2026-12-23T12:20:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "redes.yml",
     "horario": "2026-12-22T21:27:00Z",
@@ -641,13 +657,6 @@
     "workflow": "gerente.yml",
     "horario": "2026-12-18T22:13:00Z",
     "despachado": "2026-12-18T22:16:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "redes.yml",
-    "horario": "2026-12-18T21:27:00Z",
-    "despachado": "2026-12-18T21:30:03Z",
     "por": "reloj del VPS",
     "ok": true
    }
