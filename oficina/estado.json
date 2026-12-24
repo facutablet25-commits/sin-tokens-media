@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T02:06:07Z",
+ "actualizado": "2026-12-24T03:06:06Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-24T03:05:00Z",
+   "proxima": "2026-12-24T04:05:00Z",
    "notas": []
   },
   {
@@ -183,14 +183,26 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-24T03:05:00Z",
+   "proxima": "2026-12-24T04:05:00Z",
    "notas": [
     "4 posteo(s) aprobados para las próximas 24 h",
-    "9 publicado(s) hoy"
+    "0 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
+  {
+   "nombre": "Evaluar piezas",
+   "workflow": "evaluar.yml",
+   "estado": "corriendo",
+   "quien": "a mano",
+   "donde": "VPS",
+   "inicio": "2026-12-24T03:05:05Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51497157509"
+  },
   {
    "nombre": "Evaluar piezas",
    "workflow": "evaluar.yml",
@@ -505,57 +517,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50624295089"
-  },
-  {
-   "nombre": "Ciclo semanal del Gerente de marketing",
-   "workflow": "semanal.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-20T12:14:03Z",
-   "fin": "2026-12-20T12:19:35Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Procesar aprobaciones pendientes",
-     "ok": true
-    },
-    {
-     "paso": "Renovar token de Meta (vence a los 60 días)",
-     "ok": true
-    },
-    {
-     "paso": "Métricas de X (seguidores y posteos)",
-     "ok": true
-    },
-    {
-     "paso": "Coincidencia Evaluador vs Facu (reportes/coincidencia.md)",
-     "ok": true
-    },
-    {
-     "paso": "Meta de seguidores (ritmo contra 100 por red)",
-     "ok": true
-    },
-    {
-     "paso": "GEO - ¿Gemini recomienda Sin Tokens? (reportes/geo-llm.md)",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50623667917"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-24T01:42:01Z",
+  "actualizado": "2026-12-24T02:42:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1469.0,
+  "encendido_horas": 1470.0,
   "carga": [
-   0.62,
-   0.67,
-   0.5
+   0.22,
+   0.24,
+   0.25
   ],
-  "memoria_pct": 22,
+  "memoria_pct": 21,
   "disco_pct": 43,
   "runner": "libre",
   "despachos": [
