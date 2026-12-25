@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:06:04Z",
+ "actualizado": "2026-12-25T14:06:06Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-25T14:05:00Z",
+   "proxima": "2026-12-25T15:05:00Z",
    "notas": []
   },
   {
@@ -167,7 +167,7 @@
    "motor": "Claude",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-25T13:23:00Z",
+   "proxima": "2026-12-26T13:23:00Z",
    "notas": [
     "En espera: es el respaldo de Antigravity. Toma una tarea solo si lleva 24 h sin hacerse y no es de las que hace únicamente Antigravity"
    ]
@@ -183,7 +183,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-25T14:05:00Z",
+   "proxima": "2026-12-25T15:05:00Z",
    "notas": [
     "1 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -541,15 +541,15 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-25T12:54:01Z",
+  "actualizado": "2026-12-25T13:54:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1504.2,
+  "encendido_horas": 1505.2,
   "carga": [
-   0.1,
-   0.23,
-   0.26
+   0.34,
+   0.37,
+   0.32
   ],
   "memoria_pct": 25,
   "disco_pct": 45,
