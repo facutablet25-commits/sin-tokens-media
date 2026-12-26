@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T21:06:04Z",
+ "actualizado": "2026-12-26T22:06:08Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-26T22:05:00Z",
+   "proxima": "2026-12-26T23:05:00Z",
    "notas": []
   },
   {
@@ -115,7 +115,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
    },
-   "proxima": "2026-12-26T22:00:00Z",
+   "proxima": "2026-12-27T22:00:00Z",
    "notas": []
   },
   {
@@ -153,11 +153,11 @@
    "motor": "script en el VPS",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-25T21:32:40Z",
+    "cuando": "2026-12-26T21:32:37Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51850774518"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52011431599"
    },
-   "proxima": "2026-12-26T21:27:00Z",
+   "proxima": "2026-12-27T21:27:00Z",
    "notas": []
   },
   {
@@ -183,7 +183,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-26T22:05:00Z",
+   "proxima": "2026-12-26T23:05:00Z",
    "notas": [
     "0 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -191,6 +191,27 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Lectura de redes (VPS)",
+   "workflow": "redes.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-26T21:30:03Z",
+   "fin": "2026-12-26T21:32:44Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Leer IG y TikTok",
+     "ok": true
+    },
+    {
+     "paso": "Visitas al link de la bio",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52011431599"
+  },
   {
    "nombre": "Noticias y chistes (diario)",
    "workflow": "diario.yml",
@@ -517,44 +538,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51330665611"
-  },
-  {
-   "nombre": "Lectura de redes (VPS)",
-   "workflow": "redes.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-22T21:30:04Z",
-   "fin": "2026-12-22T21:32:13Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Leer IG y TikTok",
-     "ok": true
-    },
-    {
-     "paso": "Visitas al link de la bio",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51174806607"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-26T20:42:01Z",
+  "actualizado": "2026-12-26T22:04:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1536.0,
+  "encendido_horas": 1537.4,
   "carga": [
-   0.26,
-   0.32,
-   0.34
+   4.27,
+   3.79,
+   2.83
   ],
-  "memoria_pct": 20,
-  "disco_pct": 62,
+  "memoria_pct": 27,
+  "disco_pct": 63,
   "runner": "libre",
   "despachos": [
+   {
+    "workflow": "redes.yml",
+    "horario": "2026-12-26T21:27:00Z",
+    "despachado": "2026-12-26T21:30:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "diario.yml",
     "horario": "2026-12-26T12:17:00Z",
@@ -650,13 +657,6 @@
     "workflow": "semanal.yml",
     "horario": "2026-12-20T12:11:00Z",
     "despachado": "2026-12-20T12:14:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "redes.yml",
-    "horario": "2026-12-19T21:27:00Z",
-    "despachado": "2026-12-19T21:30:02Z",
     "por": "reloj del VPS",
     "ok": true
    }
