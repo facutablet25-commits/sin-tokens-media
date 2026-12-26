@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T12:25:43Z",
+ "actualizado": "2026-12-26T13:06:04Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-26T13:05:00Z",
+   "proxima": "2026-12-26T14:05:00Z",
    "notas": []
   },
   {
@@ -183,7 +183,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-26T13:05:00Z",
+   "proxima": "2026-12-26T14:05:00Z",
    "notas": [
     "0 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -194,11 +194,11 @@
   {
    "nombre": "Noticias y chistes (diario)",
    "workflow": "diario.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "VPS",
    "inicio": "2026-12-26T12:20:02Z",
-   "fin": null,
+   "fin": "2026-12-26T12:25:50Z",
    "ahora": null,
    "pasos": [
     {
@@ -541,19 +541,19 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-26T12:22:02Z",
+  "actualizado": "2026-12-26T12:56:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1527.7,
+  "encendido_horas": 1528.3,
   "carga": [
-   3.79,
-   1.36,
-   0.66
+   0.4,
+   0.44,
+   0.41
   ],
   "memoria_pct": 19,
   "disco_pct": 59,
-  "runner": "trabajando",
+  "runner": "libre",
   "despachos": [
    {
     "workflow": "diario.yml",
