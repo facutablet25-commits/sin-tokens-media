@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-27T12:06:06Z",
+ "actualizado": "2026-12-27T12:22:36Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
   "productos": 0,
   "otros": 4
  },
- "trabajando": 0,
+ "trabajando": 1,
  "agentes": [
   {
    "id": "research",
@@ -91,7 +91,7 @@
     "resultado": "success",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49108174893"
    },
-   "proxima": "2026-12-27T12:11:00Z",
+   "proxima": "2027-01-03T12:11:00Z",
    "notas": []
   },
   {
@@ -123,13 +123,9 @@
    "nombre": "Gemini",
    "rol": "Research de X: 3 chistes propios y noticias por día, sin aprobación",
    "motor": "Gemini API",
-   "estado": "ok",
-   "ultima": {
-    "cuando": "2026-12-26T12:25:14Z",
-    "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51946799759"
-   },
-   "proxima": "2026-12-27T12:17:00Z",
+   "estado": "corriendo",
+   "ultima": null,
+   "proxima": "2026-12-28T12:17:00Z",
    "notas": []
   },
   {
@@ -191,6 +187,68 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Noticias y chistes (diario)",
+   "workflow": "diario.yml",
+   "estado": "corriendo",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-27T12:20:03Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Pausa de contenido",
+     "ok": true
+    },
+    {
+     "paso": "Fecha",
+     "ok": true
+    },
+    {
+     "paso": "Fuentes del día",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52107567729"
+  },
+  {
+   "nombre": "Ciclo semanal del Gerente de marketing",
+   "workflow": "semanal.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-27T12:14:03Z",
+   "fin": "2026-12-27T12:19:37Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Procesar aprobaciones pendientes",
+     "ok": true
+    },
+    {
+     "paso": "Renovar token de Meta (vence a los 60 días)",
+     "ok": true
+    },
+    {
+     "paso": "Métricas de X (seguidores y posteos)",
+     "ok": true
+    },
+    {
+     "paso": "Coincidencia Evaluador vs Facu (reportes/coincidencia.md)",
+     "ok": true
+    },
+    {
+     "paso": "Meta de seguidores (ritmo contra 100 por red)",
+     "ok": true
+    },
+    {
+     "paso": "GEO - ¿Gemini recomienda Sin Tokens? (reportes/geo-llm.md)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52106857540"
+  },
   {
    "nombre": "Agente diseñador (web)",
    "workflow": "agente-web.yml",
@@ -476,77 +534,37 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51784068639"
-  },
-  {
-   "nombre": "Lectura de redes (VPS)",
-   "workflow": "redes.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-24T21:30:04Z",
-   "fin": "2026-12-24T21:33:02Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Leer IG y TikTok",
-     "ok": true
-    },
-    {
-     "paso": "Visitas al link de la bio",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51670337502"
-  },
-  {
-   "nombre": "Noticias y chistes (diario)",
-   "workflow": "diario.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-24T12:20:04Z",
-   "fin": "2026-12-24T12:23:40Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Pausa de contenido",
-     "ok": true
-    },
-    {
-     "paso": "Fecha",
-     "ok": true
-    },
-    {
-     "paso": "Fuentes del día",
-     "ok": true
-    },
-    {
-     "paso": "Noticias (Gemini)",
-     "ok": true
-    },
-    {
-     "paso": "Validar el tuit automático",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51583683922"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-27T11:44:01Z",
+  "actualizado": "2026-12-27T12:22:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1551.1,
+  "encendido_horas": 1551.7,
   "carga": [
-   0.23,
-   0.39,
-   0.44
+   3.23,
+   1.3,
+   0.75
   ],
-  "memoria_pct": 20,
+  "memoria_pct": 21,
   "disco_pct": 62,
-  "runner": "libre",
+  "runner": "trabajando",
   "despachos": [
+   {
+    "workflow": "diario.yml",
+    "horario": "2026-12-27T12:17:00Z",
+    "despachado": "2026-12-27T12:20:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
+   {
+    "workflow": "semanal.yml",
+    "horario": "2026-12-27T12:11:00Z",
+    "despachado": "2026-12-27T12:14:01Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "redes.yml",
     "horario": "2026-12-26T21:27:00Z",
@@ -635,20 +653,6 @@
     "workflow": "redes.yml",
     "horario": "2026-12-20T21:27:00Z",
     "despachado": "2026-12-20T21:30:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "diario.yml",
-    "horario": "2026-12-20T12:17:00Z",
-    "despachado": "2026-12-20T12:20:01Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "semanal.yml",
-    "horario": "2026-12-20T12:11:00Z",
-    "despachado": "2026-12-20T12:14:01Z",
     "por": "reloj del VPS",
     "ok": true
    }
