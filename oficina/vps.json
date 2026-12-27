@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-27T00:04:01Z",
+ "actualizado": "2026-12-27T00:08:01Z",
  "reloj": "activo",
  "cada_min": 2,
  "host": "srv2052135",
- "encendido_horas": 1539.4,
+ "encendido_horas": 1539.5,
  "carga": [
-  0.46,
-  0.86,
-  0.57
+  0.81,
+  0.69,
+  0.55
  ],
- "memoria_pct": 22,
+ "memoria_pct": 26,
  "disco_pct": 45,
- "runner": "libre",
+ "runner": "trabajando",
  "despachos": [
   {
    "workflow": "redes.yml",
