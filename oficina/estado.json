@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T00:06:05Z",
+ "actualizado": "2026-12-27T01:06:06Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -101,7 +101,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-27T01:05:00Z",
+   "proxima": "2026-12-27T02:05:00Z",
    "notas": []
   },
   {
@@ -183,7 +183,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-27T01:05:00Z",
+   "proxima": "2026-12-27T02:05:00Z",
    "notas": [
     "0 posteo(s) aprobados para las próximas 24 h",
     "1 publicado(s) hoy"
@@ -191,6 +191,84 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Agente diseñador (web)",
+   "workflow": "agente-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "VPS",
+   "inicio": "2026-12-27T00:07:28Z",
+   "fin": "2026-12-27T00:08:33Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Secrets presentes (sin mostrar valores)",
+     "ok": true
+    },
+    {
+     "paso": "Preparar página",
+     "ok": true
+    },
+    {
+     "paso": "Tests",
+     "ok": true
+    },
+    {
+     "paso": "¿Hay cuenta de Cloudflare?",
+     "ok": true
+    },
+    {
+     "paso": "KV del tope diario",
+     "ok": true
+    },
+    {
+     "paso": "Subdominio workers.dev",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Clave de Gemini en el Worker",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52029294750"
+  },
+  {
+   "nombre": "Calendario web (despliegue)",
+   "workflow": "calendario-web.yml",
+   "estado": "ok",
+   "quien": "cambio en el repo",
+   "donde": "VPS",
+   "inicio": "2026-12-27T00:07:28Z",
+   "fin": "2026-12-27T00:09:01Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run npm ci --no-audit --no-fund",
+     "ok": true
+    },
+    {
+     "paso": "Run npm test",
+     "ok": true
+    },
+    {
+     "paso": "Desplegar",
+     "ok": true
+    },
+    {
+     "paso": "Token del repo en el Worker",
+     "ok": true
+    },
+    {
+     "paso": "Probar en vivo (sin clave tiene que pedir clave)",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52029294743"
+  },
   {
    "nombre": "Fotos de la tienda (manual)",
    "workflow": "fotos-tienda.yml",
@@ -452,86 +530,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51583683922"
-  },
-  {
-   "nombre": "Evaluar piezas",
-   "workflow": "evaluar.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "VPS",
-   "inicio": "2026-12-24T03:05:05Z",
-   "fin": "2026-12-24T03:07:07Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run bash .github/scripts/ffmpeg.sh",
-     "ok": true
-    },
-    {
-     "paso": "Huecos en la cola",
-     "ok": true
-    },
-    {
-     "paso": "Piezas a evaluar",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador - si falló, las piezas van sin evaluar",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51497157509"
-  },
-  {
-   "nombre": "Evaluar piezas",
-   "workflow": "evaluar.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "VPS",
-   "inicio": "2026-12-24T02:05:05Z",
-   "fin": "2026-12-24T02:05:35Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run bash .github/scripts/ffmpeg.sh",
-     "ok": true
-    },
-    {
-     "paso": "Huecos en la cola",
-     "ok": true
-    },
-    {
-     "paso": "Piezas a evaluar",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador",
-     "ok": true
-    },
-    {
-     "paso": "Evaluador - si falló, las piezas van sin evaluar",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51488194976"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-27T00:04:01Z",
+  "actualizado": "2026-12-27T00:40:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1539.4,
+  "encendido_horas": 1540.0,
   "carga": [
-   0.46,
-   0.86,
-   0.57
+   0.12,
+   0.29,
+   0.29
   ],
-  "memoria_pct": 22,
+  "memoria_pct": 23,
   "disco_pct": 45,
   "runner": "libre",
   "despachos": [
