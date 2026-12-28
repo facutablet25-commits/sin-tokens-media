@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T02:06:07Z",
+ "actualizado": "2026-12-28T03:06:07Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-28T03:05:00Z",
+   "proxima": "2026-12-28T04:05:00Z",
    "notas": []
   },
   {
@@ -179,7 +179,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-28T03:05:00Z",
+   "proxima": "2026-12-28T04:05:00Z",
    "notas": [
     "0 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -187,6 +187,18 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Evaluar piezas",
+   "workflow": "evaluar.yml",
+   "estado": "corriendo",
+   "quien": "a mano",
+   "donde": "VPS",
+   "inicio": "2026-12-28T03:05:04Z",
+   "fin": null,
+   "ahora": null,
+   "pasos": [],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52214163111"
+  },
   {
    "nombre": "Evaluar piezas",
    "workflow": "evaluar.yml",
@@ -501,37 +513,20 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52029294743"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "VPS",
-   "inicio": "2026-12-26T23:54:25Z",
-   "fin": "2026-12-26T23:54:46Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan-promo-llevando-2.json\"",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52027853889"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-28T01:54:01Z",
+  "actualizado": "2026-12-28T02:54:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1565.2,
+  "encendido_horas": 1566.2,
   "carga": [
-   0.36,
-   0.46,
-   0.43
+   0.42,
+   0.34,
+   0.36
   ],
-  "memoria_pct": 21,
+  "memoria_pct": 22,
   "disco_pct": 45,
   "runner": "libre",
   "despachos": [
