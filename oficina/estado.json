@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T03:06:07Z",
+ "actualizado": "2026-12-28T04:06:53Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -73,9 +73,9 @@
    "motor": "Claude",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-28T02:05:27Z",
+    "cuando": "2026-12-28T03:06:56Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52206813938"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52214163111"
    },
    "proxima": "2026-12-28T23:00:00Z",
    "notas": []
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-28T04:05:00Z",
+   "proxima": "2026-12-28T05:05:00Z",
    "notas": []
   },
   {
@@ -179,9 +179,9 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-28T04:05:00Z",
+   "proxima": "2026-12-28T05:05:00Z",
    "notas": [
-    "0 posteo(s) aprobados para las próximas 24 h",
+    "1 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
    ]
   }
@@ -190,13 +190,34 @@
   {
    "nombre": "Evaluar piezas",
    "workflow": "evaluar.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "a mano",
    "donde": "VPS",
    "inicio": "2026-12-28T03:05:04Z",
-   "fin": null,
+   "fin": "2026-12-28T03:07:08Z",
    "ahora": null,
-   "pasos": [],
+   "pasos": [
+    {
+     "paso": "Run bash .github/scripts/ffmpeg.sh",
+     "ok": true
+    },
+    {
+     "paso": "Huecos en la cola",
+     "ok": true
+    },
+    {
+     "paso": "Piezas a evaluar",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador - si falló, las piezas van sin evaluar",
+     "ok": true
+    }
+   ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52214163111"
   },
   {
@@ -516,17 +537,17 @@
   }
  ],
  "vps": {
-  "actualizado": "2026-12-28T02:54:01Z",
+  "actualizado": "2026-12-28T03:40:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1566.2,
+  "encendido_horas": 1567.0,
   "carga": [
-   0.42,
    0.34,
-   0.36
+   0.35,
+   0.31
   ],
-  "memoria_pct": 22,
+  "memoria_pct": 20,
   "disco_pct": 45,
   "runner": "libre",
   "despachos": [
