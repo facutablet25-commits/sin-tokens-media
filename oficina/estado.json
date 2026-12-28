@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T00:06:08Z",
+ "actualizado": "2026-12-28T01:06:01Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-28T01:05:00Z",
+   "proxima": "2026-12-28T02:05:00Z",
    "notas": []
   },
   {
@@ -179,7 +179,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-28T01:05:00Z",
+   "proxima": "2026-12-28T02:05:00Z",
    "notas": [
     "0 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -187,6 +187,23 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Fotos de la tienda (manual)",
+   "workflow": "fotos-tienda.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "VPS",
+   "inicio": "2026-12-28T00:51:20Z",
+   "fin": "2026-12-28T00:52:19Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan-gorras-precio.json\"",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52197924160"
+  },
   {
    "nombre": "Fotos de la tienda (manual)",
    "workflow": "fotos-tienda.yml",
@@ -485,42 +502,21 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52025240399"
-  },
-  {
-   "nombre": "Lectura de redes (VPS)",
-   "workflow": "redes.yml",
-   "estado": "ok",
-   "quien": "reloj del VPS",
-   "donde": "VPS",
-   "inicio": "2026-12-26T21:30:03Z",
-   "fin": "2026-12-26T21:32:44Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Leer IG y TikTok",
-     "ok": true
-    },
-    {
-     "paso": "Visitas al link de la bio",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52011431599"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-27T23:44:01Z",
+  "actualizado": "2026-12-28T00:54:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1563.1,
+  "encendido_horas": 1564.2,
   "carga": [
-   0.35,
-   0.32,
-   0.35
+   0.55,
+   0.54,
+   0.45
   ],
-  "memoria_pct": 20,
-  "disco_pct": 62,
+  "memoria_pct": 21,
+  "disco_pct": 45,
   "runner": "libre",
   "despachos": [
    {
