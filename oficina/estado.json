@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:06:01Z",
+ "actualizado": "2026-12-28T02:06:07Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -73,9 +73,9 @@
    "motor": "Claude",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-26T03:06:53Z",
+    "cuando": "2026-12-28T02:05:27Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/51887938152"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52206813938"
    },
    "proxima": "2026-12-28T23:00:00Z",
    "notas": []
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-28T02:05:00Z",
+   "proxima": "2026-12-28T03:05:00Z",
    "notas": []
   },
   {
@@ -179,7 +179,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-28T02:05:00Z",
+   "proxima": "2026-12-28T03:05:00Z",
    "notas": [
     "0 posteo(s) aprobados para las próximas 24 h",
     "0 publicado(s) hoy"
@@ -187,6 +187,39 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Evaluar piezas",
+   "workflow": "evaluar.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "VPS",
+   "inicio": "2026-12-28T02:05:05Z",
+   "fin": "2026-12-28T02:05:38Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run bash .github/scripts/ffmpeg.sh",
+     "ok": true
+    },
+    {
+     "paso": "Huecos en la cola",
+     "ok": true
+    },
+    {
+     "paso": "Piezas a evaluar",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador - si falló, las piezas van sin evaluar",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52206813938"
+  },
   {
    "nombre": "Fotos de la tienda (manual)",
    "workflow": "fotos-tienda.yml",
@@ -485,35 +518,18 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52027853889"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "VPS",
-   "inicio": "2026-12-26T23:30:53Z",
-   "fin": "2026-12-26T23:32:08Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan-envio-70000.json\"",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52025240399"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-28T00:54:01Z",
+  "actualizado": "2026-12-28T01:54:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 1564.2,
+  "encendido_horas": 1565.2,
   "carga": [
-   0.55,
-   0.54,
-   0.45
+   0.36,
+   0.46,
+   0.43
   ],
   "memoria_pct": 21,
   "disco_pct": 45,
