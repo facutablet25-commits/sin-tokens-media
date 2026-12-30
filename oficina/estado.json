@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:23:12Z",
+ "actualizado": "2026-12-30T22:06:12Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-30T13:05:00Z",
+   "proxima": "2026-12-30T23:05:00Z",
    "notas": []
   },
   {
@@ -111,7 +111,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/50399844429"
    },
-   "proxima": "2026-12-30T22:00:00Z",
+   "proxima": "2026-12-31T22:00:00Z",
    "notas": []
   },
   {
@@ -149,11 +149,11 @@
    "motor": "script en el VPS",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-29T21:32:48Z",
+    "cuando": "2026-12-30T21:32:09Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52617889417"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52843863507"
    },
-   "proxima": "2026-12-30T21:27:00Z",
+   "proxima": "2026-12-31T21:27:00Z",
    "notas": []
   },
   {
@@ -163,7 +163,7 @@
    "motor": "Claude",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-30T13:23:00Z",
+   "proxima": "2026-12-31T13:23:00Z",
    "notas": [
     "En espera: es el respaldo de Antigravity. Toma una tarea solo si lleva 24 h sin hacerse y no es de las que hace únicamente Antigravity"
    ]
@@ -179,22 +179,43 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-30T13:05:00Z",
+   "proxima": "2026-12-30T23:05:00Z",
    "notas": [
-    "1 posteo(s) aprobados para las próximas 24 h",
-    "0 publicado(s) hoy"
+    "0 posteo(s) aprobados para las próximas 24 h",
+    "1 publicado(s) hoy"
    ]
   }
  ],
  "actividad": [
   {
+   "nombre": "Lectura de redes (VPS)",
+   "workflow": "redes.yml",
+   "estado": "ok",
+   "quien": "reloj del VPS",
+   "donde": "VPS",
+   "inicio": "2026-12-30T21:30:04Z",
+   "fin": "2026-12-30T21:32:18Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Leer IG y TikTok",
+     "ok": true
+    },
+    {
+     "paso": "Visitas al link de la bio",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52843863507"
+  },
+  {
    "nombre": "Noticias y chistes (diario)",
    "workflow": "diario.yml",
-   "estado": "corriendo",
+   "estado": "ok",
    "quien": "reloj del VPS",
    "donde": "VPS",
    "inicio": "2026-12-30T12:20:04Z",
-   "fin": null,
+   "fin": "2026-12-30T12:23:19Z",
    "ahora": null,
    "pasos": [
     {
@@ -489,40 +510,30 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52175528607"
-  },
-  {
-   "nombre": "Fotos de la tienda (manual)",
-   "workflow": "fotos-tienda.yml",
-   "estado": "ok",
-   "quien": "a mano",
-   "donde": "VPS",
-   "inicio": "2026-12-27T21:40:03Z",
-   "fin": "2026-12-27T21:41:49Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Run python -m sintokens.fotos_tienda plan \"fotos/tienda/plan-gorras-bordado.json\"",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52175526421"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-30T12:22:01Z",
+  "actualizado": "2026-12-30T22:04:02Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 13.4,
+  "encendido_horas": 23.1,
   "carga": [
-   0.18,
-   0.3,
-   0.28
+   2.03,
+   3.49,
+   3.39
   ],
-  "memoria_pct": 19,
-  "disco_pct": 60,
-  "runner": "trabajando",
+  "memoria_pct": 33,
+  "disco_pct": 66,
+  "runner": "libre",
   "despachos": [
+   {
+    "workflow": "redes.yml",
+    "horario": "2026-12-30T21:27:00Z",
+    "despachado": "2026-12-30T21:30:03Z",
+    "por": "reloj del VPS",
+    "ok": true
+   },
    {
     "workflow": "diario.yml",
     "horario": "2026-12-30T12:17:00Z",
@@ -618,13 +629,6 @@
     "workflow": "diario.yml",
     "horario": "2026-12-24T12:17:00Z",
     "despachado": "2026-12-24T12:20:02Z",
-    "por": "reloj del VPS",
-    "ok": true
-   },
-   {
-    "workflow": "redes.yml",
-    "horario": "2026-12-23T21:27:00Z",
-    "despachado": "2026-12-23T21:30:02Z",
     "por": "reloj del VPS",
     "ok": true
    }
