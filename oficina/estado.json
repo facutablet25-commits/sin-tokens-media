@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:06:04Z",
+ "actualizado": "2026-12-31T02:06:06Z",
  "pendientes_telegram": {
   "piezas": 2,
   "lotes": 4,
@@ -73,9 +73,9 @@
    "motor": "Claude",
    "estado": "ok",
    "ultima": {
-    "cuando": "2026-12-28T03:06:56Z",
+    "cuando": "2026-12-31T02:05:21Z",
     "resultado": "success",
-    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52214163111"
+    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52883527868"
    },
    "proxima": "2026-12-31T23:00:00Z",
    "notas": []
@@ -97,7 +97,7 @@
    "motor": "script",
    "estado": "sin-datos",
    "ultima": null,
-   "proxima": "2026-12-31T02:05:00Z",
+   "proxima": "2026-12-31T03:05:00Z",
    "notas": []
   },
   {
@@ -179,7 +179,7 @@
     "resultado": "failure",
     "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/49792926955"
    },
-   "proxima": "2026-12-31T02:05:00Z",
+   "proxima": "2026-12-31T03:05:00Z",
    "notas": [
     "0 posteo(s) aprobados para las próximas 24 h",
     "1 publicado(s) hoy"
@@ -187,6 +187,39 @@
   }
  ],
  "actividad": [
+  {
+   "nombre": "Evaluar piezas",
+   "workflow": "evaluar.yml",
+   "estado": "ok",
+   "quien": "a mano",
+   "donde": "VPS",
+   "inicio": "2026-12-31T02:05:05Z",
+   "fin": "2026-12-31T02:05:32Z",
+   "ahora": null,
+   "pasos": [
+    {
+     "paso": "Run bash .github/scripts/ffmpeg.sh",
+     "ok": true
+    },
+    {
+     "paso": "Huecos en la cola",
+     "ok": true
+    },
+    {
+     "paso": "Piezas a evaluar",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador",
+     "ok": true
+    },
+    {
+     "paso": "Evaluador - si falló, las piezas van sin evaluar",
+     "ok": true
+    }
+   ],
+   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52883527868"
+  },
   {
    "nombre": "Lectura de redes (VPS)",
    "workflow": "redes.yml",
@@ -465,66 +498,21 @@
     }
    ],
    "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52175529020"
-  },
-  {
-   "nombre": "Agente diseñador (web)",
-   "workflow": "agente-web.yml",
-   "estado": "ok",
-   "quien": "cambio en el repo",
-   "donde": "VPS",
-   "inicio": "2026-12-27T21:40:04Z",
-   "fin": "2026-12-27T21:41:18Z",
-   "ahora": null,
-   "pasos": [
-    {
-     "paso": "Secrets presentes (sin mostrar valores)",
-     "ok": true
-    },
-    {
-     "paso": "Preparar página",
-     "ok": true
-    },
-    {
-     "paso": "Tests",
-     "ok": true
-    },
-    {
-     "paso": "¿Hay cuenta de Cloudflare?",
-     "ok": true
-    },
-    {
-     "paso": "KV del tope diario",
-     "ok": true
-    },
-    {
-     "paso": "Subdominio workers.dev",
-     "ok": true
-    },
-    {
-     "paso": "Desplegar",
-     "ok": true
-    },
-    {
-     "paso": "Clave de Gemini en el Worker",
-     "ok": true
-    }
-   ],
-   "url": "https://github.com/facutablet25-commits/sin-tokens/actions/runs/52175528607"
   }
  ],
  "vps": {
-  "actualizado": "2026-12-31T00:36:01Z",
+  "actualizado": "2026-12-31T01:36:01Z",
   "reloj": "activo",
   "cada_min": 2,
   "host": "srv2052135",
-  "encendido_horas": 25.7,
+  "encendido_horas": 26.7,
   "carga": [
-   0.27,
-   0.41,
-   0.44
+   4.51,
+   3.97,
+   3.27
   ],
-  "memoria_pct": 21,
-  "disco_pct": 45,
+  "memoria_pct": 33,
+  "disco_pct": 53,
   "runner": "libre",
   "despachos": [
    {
